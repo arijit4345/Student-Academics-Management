@@ -1,0 +1,3 @@
+package com.studentrecords.view;
+import javax.swing.*;import java.awt.*;
+public class ReportPanel extends JPanel {public final JComboBox<AcademicPanel.StudentChoice> student=new JComboBox<>();public final JButton generate=new JButton("Generate Report"),export=new JButton("Export TXT");public final JTextArea report=new JTextArea();public ReportPanel(){setLayout(new BorderLayout(10,10));JPanel top=new JPanel(new FlowLayout(FlowLayout.LEFT));top.add(new JLabel("Student:"));top.add(student);top.add(generate);top.add(export);add(top,BorderLayout.NORTH);report.setEditable(false);report.setFont(new Font(Font.MONOSPACED,Font.PLAIN,13));report.setMargin(new Insets(12,12,12,12));add(new JScrollPane(report),BorderLayout.CENTER);}}

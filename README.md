@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Academic Record Management System — MVC + MySQL
 
 Desktop application built with Java 17, Swing, JDBC, MySQL and Maven.
@@ -57,3 +58,6 @@ A+ >= 90, A >= 80, B >= 70, C >= 60, D >= 50, F < 50. Attendance counts Present 
 - `Access denied`: correct `db.username` and `db.password`.
 - `Unknown database`: execute the provided SQL script first.
 - `No suitable driver`: build with Maven; the project packages MySQL Connector/J in the executable JAR.
+=======
+# Student-Academics-Management
+>>>>>>> 4a491cf9d40ae98d2fc90de540b7bcbb97074cf4

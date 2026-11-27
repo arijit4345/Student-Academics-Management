@@ -1,59 +1,75 @@
 package com.studentrecords.controller;
 
-import com.studentrecords.dao.StudentDAO;
+import com.studentrecords.model.StudentData;
 import com.studentrecords.model.Student;
 import com.studentrecords.view.StudentPanel;
-import javax.swing.*;
+
+import javax.swing.JOptionPane;
 import javax.swing.table.DefaultTableModel;
 import java.sql.SQLException;
-import java.util.*;
 
 public class StudentController {
-    private final StudentDAO dao;
+
+    private final StudentData students;
     private final StudentPanel view;
     private int selectedId = -1;
 
-    public StudentController(StudentDAO dao, StudentPanel view) {
-        this.dao = dao;
+    public StudentController(StudentData dao, StudentPanel view) {
+        this.students = dao;
         this.view = view;
-        view.add.addActionListener(e -> save(false));
-        view.update.addActionListener(e -> save(true));
-        view.delete.addActionListener(e -> delete());
-        view.clear.addActionListener(e -> {
-            selectedId = -1;
-            view.clearForm();
-        });
-        view.table.getSelectionModel().addListSelectionListener(e -> {
-            if (!e.getValueIsAdjusting() && view.table.getSelectedRow() >= 0)
+
+        view.add.addActionListener(event -> save(false));
+        view.update.addActionListener(event -> save(true));
+        view.delete.addActionListener(event -> delete());
+        view.clear.addActionListener(event -> clearForm());
+        view.table.getSelectionModel().addListSelectionListener(event -> {
+            if (!event.getValueIsAdjusting() && view.table.getSelectedRow() >= 0) {
                 loadSelected();
+            }
         });
+
         refresh();
     }
 
-    private Student form() {
-        String roll = view.roll.getText().trim(), name = view.name.getText().trim();
-        if (roll.isEmpty() || name.isEmpty())
+    private Student readForm() {
+        String rollNumber = view.roll.getText().trim();
+        String name = view.name.getText().trim();
+
+        if (rollNumber.isEmpty() || name.isEmpty()) {
             throw new IllegalArgumentException("Roll number and name are required.");
-        return new Student(selectedId, roll, name, (String) view.gender.getSelectedItem(), view.dob.getText().trim(),
-                view.email.getText().trim(), view.phone.getText().trim(), view.address.getText().trim(),
-                view.course.getText().trim(), view.department.getText().trim());
+        }
+
+        return new Student(
+                selectedId,
+                rollNumber,
+                name,
+                (String) view.gender.getSelectedItem(),
+                view.dob.getText().trim(),
+                view.email.getText().trim(),
+                view.phone.getText().trim(),
+                view.address.getText().trim(),
+                view.course.getText().trim(),
+                view.department.getText().trim());
     }
 
     private void save(boolean update) {
         try {
-            Student s = form();
+            Student student = readForm();
             if (update) {
-                if (selectedId < 0)
+                if (selectedId < 0) {
                     throw new IllegalArgumentException("Select a student from the table first.");
-                dao.update(s);
-            } else
-                dao.insert(s);
+                }
+                students.update(student);
+            } else {
+                students.insert(student);
+            }
+
+            clearForm();
             refresh();
-            view.clearForm();
-            selectedId = -1;
-            JOptionPane.showMessageDialog(view, update ? "Student updated." : "Student registered.");
-        } catch (Exception ex) {
-            showError(ex);
+            JOptionPane.showMessageDialog(view,
+                    update ? "Student updated." : "Student registered.");
+        } catch (Exception error) {
+            showError(error);
         }
     }
 
@@ -63,52 +79,78 @@ public class StudentController {
             showError(new IllegalArgumentException("Select a student first."));
             return;
         }
-        int model = view.table.convertRowIndexToModel(row);
-        int id = (int) view.table.getModel().getValueAt(model, 0);
-        if (JOptionPane.showConfirmDialog(view, "Delete this student and their academic records?", "Confirm",
-                JOptionPane.YES_NO_OPTION) == JOptionPane.YES_OPTION)
-            try {
-                dao.delete(id);
-                selectedId = -1;
-                view.clearForm();
-                refresh();
-            } catch (Exception ex) {
-                showError(ex);
-            }
+
+        int modelRow = view.table.convertRowIndexToModel(row);
+        int id = (int) view.table.getModel().getValueAt(modelRow, 0);
+        int choice = JOptionPane.showConfirmDialog(
+                view,
+                "Delete this student and their academic records?",
+                "Confirm",
+                JOptionPane.YES_NO_OPTION);
+
+        if (choice != JOptionPane.YES_OPTION) {
+            return;
+        }
+
+        try {
+            students.delete(id);
+            clearForm();
+            refresh();
+        } catch (Exception error) {
+            showError(error);
+        }
     }
 
     private void loadSelected() {
         int row = view.table.convertRowIndexToModel(view.table.getSelectedRow());
         selectedId = (int) view.table.getModel().getValueAt(row, 0);
+
         try {
-            Student s = dao.findById(selectedId).orElseThrow();
-            view.roll.setText(s.getRollNumber());
-            view.name.setText(s.getName());
-            view.gender.setSelectedItem(s.getGender());
-            view.dob.setText(s.getDateOfBirth());
-            view.email.setText(s.getEmail());
-            view.phone.setText(s.getPhone());
-            view.address.setText(s.getAddress());
-            view.course.setText(s.getCourse());
-            view.department.setText(s.getDepartment());
-        } catch (Exception ex) {
-            showError(ex);
+            Student student = students.findById(selectedId).orElseThrow();
+            view.roll.setText(student.getRollNumber());
+            view.name.setText(student.getName());
+            view.gender.setSelectedItem(student.getGender());
+            view.dob.setText(student.getDateOfBirth());
+            view.email.setText(student.getEmail());
+            view.phone.setText(student.getPhone());
+            view.address.setText(student.getAddress());
+            view.course.setText(student.getCourse());
+            view.department.setText(student.getDepartment());
+        } catch (Exception error) {
+            showError(error);
         }
+    }
+
+    private void clearForm() {
+        selectedId = -1;
+        view.clearForm();
     }
 
     public void refresh() {
         try {
-            DefaultTableModel m = (DefaultTableModel) view.table.getModel();
-            m.setRowCount(0);
-            for (Student s : dao.findAll())
-                m.addRow(new Object[] { s.getId(), s.getRollNumber(), s.getName(), s.getGender(), s.getDateOfBirth(),
-                        s.getEmail(), s.getPhone(), s.getCourse(), s.getDepartment() });
-        } catch (SQLException ex) {
-            showError(ex);
+            DefaultTableModel model = (DefaultTableModel) view.table.getModel();
+            model.setRowCount(0);
+
+            for (Student student : students.findAll()) {
+                model.addRow(new Object[]{
+                        student.getId(),
+                        student.getRollNumber(),
+                        student.getName(),
+                        student.getGender(),
+                        student.getDateOfBirth(),
+                        student.getEmail(),
+                        student.getPhone(),
+                        student.getCourse(),
+                        student.getDepartment()
+                });
+            }
+        } catch (SQLException error) {
+            showError(error);
         }
     }
 
-    private void showError(Exception e) {
-        JOptionPane.showMessageDialog(view, e.getMessage(), "Error", JOptionPane.ERROR_MESSAGE);
+    private void showError(Exception error) {
+        JOptionPane.showMessageDialog(view, error.getMessage(), "Error",
+                JOptionPane.ERROR_MESSAGE);
     }
 }

@@ -1,0 +1,61 @@
+roll_number,name,gender,dob,email,phone,address,course,department
+TIC2022ECE001,Riya Banerjee,Female,2003-03-24,riya.banerjee14@gmail.com,8183197857,"152, Raja Rammohan Sarani, Baguiati, Kolkata - 700059",B.Tech,Electronics & Communication Engineering
+TIC2024CSE002,Arijit Mukherjee,Male,2002-09-07,arijit.mukherjee92@gmail.com,8183140807,"57, Raja Rammohan Sarani, Baranagar, Kolkata - 700036",B.Tech,Computer Science & Engineering
+TIC2024ECE003,Ananya Guha,Female,2005-06-09,ananya.guha20@gmail.com,9755176955,"24, Raja Rammohan Sarani, Lake Town, Kolkata - 700089",B.Tech,Electronics & Communication Engineering
+TIC2023CSE004,Tanmoy Kar,Male,2002-12-15,tanmoy.kar69@gmail.com,9860806024,"142, Netaji Subhas Road, Baguiati, Kolkata - 700059",B.Tech,Computer Science & Engineering
+TIC2022ECE005,Swastika Dutta,Female,2003-05-03,swastika.dutta30@gmail.com,7023556182,"72, Raja Rammohan Sarani, Tollygunge, Kolkata - 700033",B.Tech,Electronics & Communication Engineering
+TIC2022CSE006,Puja Sen,Female,2004-12-22,puja.sen83@gmail.com,9891756179,"137, Block B, Behala, Kolkata - 700034",B.Tech,Computer Science & Engineering
+TIC2024CSE007,Anirban Chakraborty,Male,2003-11-11,anirban.chakraborty99@gmail.com,7017507864,"211, Main Road, Jadavpur, Kolkata - 700032",B.Tech,Computer Science & Engineering
+TIC2024CSE008,Trisha Bose,Female,2004-04-21,trisha.bose64@gmail.com,9096282117,"37, Netaji Subhas Road, Sodepur, Kolkata - 700110",B.Tech,Computer Science & Engineering
+TIC2023IT009,Ritwik Majumdar,Male,2005-10-13,ritwik.majumdar47@gmail.com,9728566572,"127, Main Road, Ballygunge, Kolkata - 700019",B.Tech,Information Technology
+TIC2022CSE010,Mrinmoy Ghosh,Male,2005-10-03,mrinmoy.ghosh50@gmail.com,9089978790,"136, Netaji Subhas Road, Sodepur, Kolkata - 700110",B.Tech,Computer Science & Engineering
+TIC2024ME011,Payel Kar,Female,2002-11-18,payel.kar97@gmail.com,9696028436,"29, Netaji Subhas Road, Howrah Shibpur, Kolkata - 711102",B.Tech,Mechanical Engineering
+TIC2024CSE012,Sreya Chakraborty,Female,2004-09-25,sreya.chakraborty23@gmail.com,8924282218,"216, Block B, Barasat, Kolkata - 700124",B.Tech,Computer Science & Engineering
+TIC2024ECE013,Subham Barik,Male,2002-10-11,subham.barik63@gmail.com,9825014631,"225, Ward Lane, Kasba, Kolkata - 700107",B.Tech,Electronics & Communication Engineering
+TIC2024CSE014,Ipsita Chatterjee,Female,2002-02-24,ipsita.chatterjee63@gmail.com,7019289546,"197, Station Road, Kestopur, Kolkata - 700101",B.Tech,Computer Science & Engineering
+TIC2022ME015,Rajdip Biswas,Male,2004-09-28,rajdip.biswas78@gmail.com,9038427073,"194, Block B, Kestopur, Kolkata - 700101",B.Tech,Mechanical Engineering
+TIC2024CSE016,Tanushree Halder,Female,2004-08-17,tanushree.halder58@gmail.com,9843273328,"17, Netaji Subhas Road, Jadavpur, Kolkata - 700032",B.Tech,Computer Science & Engineering
+TIC2022CSE017,Koushik Pal,Male,2002-02-23,koushik.pal81@gmail.com,9840728046,"232, Main Road, Baguiati, Kolkata - 700059",B.Tech,Computer Science & Engineering
+TIC2024CSE018,Priya Paul,Female,2005-04-18,priya.paul17@gmail.com,8186644106,"122, Station Road, Belgharia, Kolkata - 700056",B.Tech,Computer Science & Engineering
+TIC2024CSE019,Aditi Dutta,Female,2005-06-14,aditi.dutta53@gmail.com,9017270733,"16, Raja Rammohan Sarani, Lake Town, Kolkata - 700089",B.Tech,Computer Science & Engineering
+TIC2024CSE020,Riya Roy,Female,2005-03-14,riya.roy24@gmail.com,9672092888,"224, Main Road, Jadavpur, Kolkata - 700032",B.Tech,Computer Science & Engineering
+TIC2024EE021,Madhumita Naskar,Female,2002-01-21,madhumita.naskar70@gmail.com,7011980765,"238, Ward Lane, Baguiati, Kolkata - 700059",B.Tech,Electrical Engineering
+TIC2022CSE022,Anirban Poddar,Male,2005-01-06,anirban.poddar49@gmail.com,9862401521,"238, Ward Lane, New Town Action Area I, Kolkata - 700156",B.Tech,Computer Science & Engineering
+TIC2024IT023,Shreya Poddar,Female,2005-03-07,shreya.poddar38@gmail.com,9717849494,"189, Block A, Belgharia, Kolkata - 700056",B.Tech,Information Technology
+TIC2024CSE024,Sagnik Mondal,Male,2005-09-28,sagnik.mondal68@gmail.com,9717634247,"21, Ward Lane, Ballygunge, Kolkata - 700019",B.Tech,Computer Science & Engineering
+TIC2022CSE025,Sourav Basu,Male,2005-02-19,sourav.basu32@gmail.com,8989795010,"159, Main Road, Salt Lake Sector III, Kolkata - 700106",B.Tech,Computer Science & Engineering
+TIC2024IT026,Aditi Sarkar,Female,2004-05-07,aditi.sarkar86@gmail.com,8152169044,"68, Raja Rammohan Sarani, Jadavpur, Kolkata - 700032",B.Tech,Information Technology
+TIC2023CSE027,Rajdip Mitra,Male,2002-01-15,rajdip.mitra80@gmail.com,8923419256,"138, Station Road, Baguiati, Kolkata - 700059",B.Tech,Computer Science & Engineering
+TIC2022CSE028,Moumita Dasgupta,Female,2003-06-10,moumita.dasgupta21@gmail.com,9082909480,"157, Ward Lane, Barasat, Kolkata - 700124",B.Tech,Computer Science & Engineering
+TIC2024IT029,Rajdip Sinha,Male,2002-03-09,rajdip.sinha15@gmail.com,9884252420,"70, Netaji Subhas Road, Dum Dum, Kolkata - 700030",B.Tech,Information Technology
+TIC2024CSE030,Ronit Mondal,Male,2004-09-16,ronit.mondal33@gmail.com,7016818112,"163, Raja Rammohan Sarani, Baguiati, Kolkata - 700059",B.Tech,Computer Science & Engineering
+TIC2022CSE031,Debolina Chatterjee,Female,2004-03-24,debolina.chatterjee57@gmail.com,8967403166,"3, Main Road, Kestopur, Kolkata - 700101",B.Tech,Computer Science & Engineering
+TIC2024ME032,Nilanjan Halder,Male,2002-06-19,nilanjan.halder71@gmail.com,9767684996,"11, Netaji Subhas Road, Dum Dum, Kolkata - 700030",B.Tech,Mechanical Engineering
+TIC2024CSE033,Sneha Nandi,Female,2003-11-04,sneha.nandi46@gmail.com,7085146293,"250, Block A, Baranagar, Kolkata - 700036",B.Tech,Computer Science & Engineering
+TIC2022CSE034,Partha Dasgupta,Male,2003-07-01,partha.dasgupta23@gmail.com,8154585178,"206, Block B, Baranagar, Kolkata - 700036",B.Tech,Computer Science & Engineering
+TIC2022ECE035,Aniket Sen,Male,2005-01-28,aniket.sen61@gmail.com,9736786211,"90, Netaji Subhas Road, Sodepur, Kolkata - 700110",B.Tech,Electronics & Communication Engineering
+TIC2022CSE036,Ipsita Roy,Female,2005-06-09,ipsita.roy9@gmail.com,7047463522,"165, Block A, Kasba, Kolkata - 700107",B.Tech,Computer Science & Engineering
+TIC2022ME037,Payel Mondal,Female,2004-03-19,payel.mondal34@gmail.com,9824549543,"112, Netaji Subhas Road, Rajarhat, Kolkata - 700135",B.Tech,Mechanical Engineering
+TIC2022CE038,Aditi Basu,Female,2005-10-07,aditi.basu33@gmail.com,9868526649,"134, Ward Lane, Salt Lake Sector V, Kolkata - 700091",B.Tech,Civil Engineering
+TIC2024CSE039,Tanmoy Poddar,Male,2004-10-11,tanmoy.poddar85@gmail.com,7026726926,"130, Netaji Subhas Road, Barasat, Kolkata - 700124",B.Tech,Computer Science & Engineering
+TIC2024IT040,Sayani Makar,Female,2003-04-14,sayani.makar86@gmail.com,9033357554,"146, Netaji Subhas Road, Rajarhat, Kolkata - 700135",B.Tech,Information Technology
+TIC2023EE041,Trisha Pal,Female,2004-04-14,trisha.pal75@gmail.com,8997873101,"120, Raja Rammohan Sarani, Howrah Shibpur, Kolkata - 711102",B.Tech,Electrical Engineering
+TIC2024CSE042,Tanushree Paul,Female,2003-11-03,tanushree.paul37@gmail.com,8999100953,"86, Main Road, Rajarhat, Kolkata - 700135",B.Tech,Computer Science & Engineering
+TIC2022CSE043,Rajdip Saha,Male,2003-01-02,rajdip.saha32@gmail.com,9092043803,"117, Raja Rammohan Sarani, Baguiati, Kolkata - 700059",B.Tech,Computer Science & Engineering
+TIC2023CSE044,Ronit Halder,Male,2003-03-21,ronit.halder89@gmail.com,9824305904,"57, Station Road, Baranagar, Kolkata - 700036",B.Tech,Computer Science & Engineering
+TIC2022CSE045,Sneha Pal,Female,2005-03-26,sneha.pal60@gmail.com,8181287314,"153, Netaji Subhas Road, Kestopur, Kolkata - 700101",B.Tech,Computer Science & Engineering
+TIC2024ECE046,Madhumita Basu,Female,2005-09-15,madhumita.basu21@gmail.com,8173709724,"67, Ward Lane, Sodepur, Kolkata - 700110",B.Tech,Electronics & Communication Engineering
+TIC2024CSE047,Debasish Mitra,Male,2005-11-08,debasish.mitra36@gmail.com,9020399639,"61, Netaji Subhas Road, Barasat, Kolkata - 700124",B.Tech,Computer Science & Engineering
+TIC2022IT048,Sayani Nandi,Female,2003-04-13,sayani.nandi89@gmail.com,9738716269,"107, Raja Rammohan Sarani, Baguiati, Kolkata - 700059",B.Tech,Information Technology
+TIC2022CSE049,Payel Chakraborty,Female,2005-07-25,payel.chakraborty75@gmail.com,8112621534,"98, Raja Rammohan Sarani, Belgharia, Kolkata - 700056",B.Tech,Computer Science & Engineering
+TIC2023ECE050,Tanmoy Saha,Male,2003-08-08,tanmoy.saha35@gmail.com,9075181765,"100, Netaji Subhas Road, Salt Lake Sector V, Kolkata - 700091",B.Tech,Electronics & Communication Engineering
+TIC2023CSE051,Trisha Majumdar,Female,2003-10-18,trisha.majumdar4@gmail.com,9089442503,"170, Main Road, Belgharia, Kolkata - 700056",B.Tech,Computer Science & Engineering
+TIC2023CSE052,Dipan Poddar,Male,2003-01-09,dipan.poddar49@gmail.com,9638408562,"84, Netaji Subhas Road, Sodepur, Kolkata - 700110",B.Tech,Computer Science & Engineering
+TIC2023CE053,Debolina Guha,Female,2004-02-16,debolina.guha3@gmail.com,8182399599,"244, Netaji Subhas Road, Salt Lake Sector III, Kolkata - 700106",B.Tech,Civil Engineering
+TIC2024ECE054,Dipan Mukherjee,Male,2002-01-08,dipan.mukherjee26@gmail.com,7012735359,"40, Station Road, Rajarhat, Kolkata - 700135",B.Tech,Electronics & Communication Engineering
+TIC2022CSE055,Rohit Sarkar,Male,2005-12-09,rohit.sarkar99@gmail.com,9632520277,"156, Block B, Rajarhat, Kolkata - 700135",B.Tech,Computer Science & Engineering
+TIC2023ECE056,Riya Guha,Female,2002-10-01,riya.guha40@gmail.com,8960372847,"242, Block B, Tollygunge, Kolkata - 700033",B.Tech,Electronics & Communication Engineering
+TIC2024IT057,Sourav Dey,Male,2003-02-23,sourav.dey99@gmail.com,9690585882,"204, Block A, Lake Town, Kolkata - 700089",B.Tech,Information Technology
+TIC2023CSE058,Tanmoy Pal,Male,2002-09-21,tanmoy.pal44@gmail.com,9866379329,"28, Raja Rammohan Sarani, Park Street, Kolkata - 700016",B.Tech,Computer Science & Engineering
+TIC2022CSE059,Madhumita Halder,Female,2004-10-26,madhumita.halder69@gmail.com,7074893936,"112, Ward Lane, Sodepur, Kolkata - 700110",B.Tech,Computer Science & Engineering
+TIC2022CSE060,Sayani Kar,Female,2004-08-08,sayani.kar97@gmail.com,9086483924,"172, Raja Rammohan Sarani, Rajarhat, Kolkata - 700135",B.Tech,Computer Science & Engineering

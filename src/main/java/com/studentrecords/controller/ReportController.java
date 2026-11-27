@@ -1,93 +1,129 @@
 package com.studentrecords.controller;
 
-import com.studentrecords.dao.*;
-import com.studentrecords.model.*;
-import com.studentrecords.view.*;
-import javax.swing.*;
-import java.io.*;
-import java.nio.file.*;
+import com.studentrecords.model.AttendanceData;
+import com.studentrecords.model.MarkData;
+import com.studentrecords.model.StudentData;
+import com.studentrecords.model.Mark;
+import com.studentrecords.model.Student;
+import com.studentrecords.view.AcademicPanel;
+import com.studentrecords.view.ReportPanel;
+
+import javax.swing.JFileChooser;
+import javax.swing.JOptionPane;
+import java.io.File;
+import java.io.IOException;
+import java.nio.file.Files;
 
 public class ReportController {
-    private final StudentDAO students;
-    private final AttendanceDAO attendance;
-    private final MarkDAO marks;
-    private final ReportPanel view;
-    private String latest = "";
 
-    public ReportController(StudentDAO s, AttendanceDAO a, MarkDAO m, ReportPanel v) {
-        students = s;
-        attendance = a;
-        marks = m;
-        view = v;
-        view.generate.addActionListener(e -> generate());
-        view.export.addActionListener(e -> export());
+    private final StudentData students;
+    private final AttendanceData attendance;
+    private final MarkData marks;
+    private final ReportPanel view;
+    private String latestReport = "";
+
+    public ReportController(StudentData students, AttendanceData attendance,
+                            MarkData marks, ReportPanel view) {
+        this.students = students;
+        this.attendance = attendance;
+        this.marks = marks;
+        this.view = view;
+
+        view.generate.addActionListener(event -> generate());
+        view.export.addActionListener(event -> export());
         loadStudents();
     }
 
     public void loadStudents() {
         try {
             view.student.removeAllItems();
-            for (Student s : students.findAll())
-                view.student
-                        .addItem(new AcademicPanel.StudentChoice(s.getId(), s.getRollNumber() + " - " + s.getName()));
-        } catch (Exception e) {
-            error(e);
+            for (Student student : students.findAll()) {
+                view.student.addItem(new AcademicPanel.StudentChoice(
+                        student.getId(),
+                        student.getRollNumber() + " - " + student.getName()));
+            }
+        } catch (Exception error) {
+            showError(error);
         }
     }
 
     private void generate() {
         try {
-            AcademicPanel.StudentChoice c = (AcademicPanel.StudentChoice) view.student.getSelectedItem();
-            if (c == null)
+            AcademicPanel.StudentChoice choice =
+                    (AcademicPanel.StudentChoice) view.student.getSelectedItem();
+            if (choice == null) {
                 throw new IllegalArgumentException("No student selected.");
-            Student s = students.findById(c.id).orElseThrow();
-            StringBuilder b = new StringBuilder();
-            b.append("STUDENT ACADEMIC PERFORMANCE REPORT\n====================================\n\n").append("Name: ")
-                    .append(s.getName()).append("\nRoll Number: ").append(s.getRollNumber()).append("\nCourse: ")
-                    .append(s.getCourse()).append("\nDepartment: ").append(s.getDepartment()).append("\nEmail: ")
-                    .append(s.getEmail()).append("\nPhone: ").append(s.getPhone())
-                    .append("\n\nATTENDANCE\n----------\nAttendance percentage: ")
-                    .append(String.format("%.2f%%", attendance.percentage(c.id)))
-                    .append("\n\nEXAMINATION RESULTS\n-------------------\n");
-            double total = 0, max = 0;
-            for (Mark m : marks.findByStudent(c.id)) {
-                b.append(String.format("%-18s %-18s %7.2f / %-7.2f Grade: %s%n", m.getExamName(), m.getSubject(),
-                        m.getScore(), m.getMaxScore(), m.getGrade()));
-                total += m.getScore();
-                max += m.getMaxScore();
             }
-            double avg = max == 0 ? 0 : 100 * total / max;
-            b.append("\nOverall Average: ").append(String.format("%.2f%%", avg)).append("\nOverall Grade: ")
-                    .append(grade(avg)).append("\n");
-            latest = b.toString();
-            view.report.setText(latest);
+
+            Student student = students.findById(choice.id).orElseThrow();
+            StringBuilder report = new StringBuilder();
+            appendStudentDetails(report, student);
+            report.append("\nATTENDANCE\n----------\n")
+                    .append("Attendance percentage: ")
+                    .append(String.format("%.2f%%", attendance.percentage(choice.id)))
+                    .append("\n\nEXAMINATION RESULTS\n-------------------\n");
+
+            double totalScore = 0;
+            double totalMaximum = 0;
+            for (Mark mark : marks.findByStudent(choice.id)) {
+                report.append(String.format(
+                        "%-18s %-18s %7.2f / %-7.2f Grade: %s%n",
+                        mark.getExamName(), mark.getSubject(), mark.getScore(),
+                        mark.getMaxScore(), mark.getGrade()));
+                totalScore += mark.getScore();
+                totalMaximum += mark.getMaxScore();
+            }
+
+            double average = totalMaximum == 0
+                    ? 0
+                    : totalScore * 100 / totalMaximum;
+            report.append("\nOverall Average: ")
+                    .append(String.format("%.2f%%", average))
+                    .append("\nOverall Grade: ")
+                    .append(Mark.gradeForPercentage(average))
+                    .append('\n');
+
+            latestReport = report.toString();
+            view.report.setText(latestReport);
             view.report.setCaretPosition(0);
-        } catch (Exception e) {
-            error(e);
+        } catch (Exception error) {
+            showError(error);
         }
     }
 
-    private String grade(double p) {
-        return p >= 90 ? "A+" : p >= 80 ? "A" : p >= 70 ? "B" : p >= 60 ? "C" : p >= 50 ? "D" : "F";
+    private void appendStudentDetails(StringBuilder report, Student student) {
+        report.append("STUDENT ACADEMIC PERFORMANCE REPORT\n")
+                .append("====================================\n\n")
+                .append("Name: ").append(student.getName()).append('\n')
+                .append("Roll Number: ").append(student.getRollNumber()).append('\n')
+                .append("Course: ").append(student.getCourse()).append('\n')
+                .append("Department: ").append(student.getDepartment()).append('\n')
+                .append("Email: ").append(student.getEmail()).append('\n')
+                .append("Phone: ").append(student.getPhone()).append('\n');
     }
 
     private void export() {
-        if (latest.isBlank()) {
-            error(new IllegalArgumentException("Generate a report first."));
+        if (latestReport.isBlank()) {
+            showError(new IllegalArgumentException("Generate a report first."));
             return;
         }
+
         JFileChooser chooser = new JFileChooser();
         chooser.setSelectedFile(new File("student-performance-report.txt"));
-        if (chooser.showSaveDialog(view) == JFileChooser.APPROVE_OPTION)
-            try {
-                Files.writeString(chooser.getSelectedFile().toPath(), latest);
-                JOptionPane.showMessageDialog(view, "Report exported successfully.");
-            } catch (IOException e) {
-                error(e);
-            }
+        if (chooser.showSaveDialog(view) != JFileChooser.APPROVE_OPTION) {
+            return;
+        }
+
+        try {
+            Files.writeString(chooser.getSelectedFile().toPath(), latestReport);
+            JOptionPane.showMessageDialog(view, "Report exported successfully.");
+        } catch (IOException error) {
+            showError(error);
+        }
     }
 
-    private void error(Exception e) {
-        JOptionPane.showMessageDialog(view, e.getMessage(), "Report Error", JOptionPane.ERROR_MESSAGE);
+    private void showError(Exception error) {
+        JOptionPane.showMessageDialog(view, error.getMessage(), "Report Error",
+                JOptionPane.ERROR_MESSAGE);
     }
 }

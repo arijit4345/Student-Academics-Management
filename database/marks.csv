@@ -1,0 +1,1441 @@
+student_id,subject,exam_name,score,max_score
+1,Design and Analysis of Algorithms,CA1,14.50,20.00
+1,Design and Analysis of Algorithms,CA2,14.00,20.00
+1,Design and Analysis of Algorithms,Assignment,8.00,10.00
+1,Design and Analysis of Algorithms,Mid-Semester,32.50,50.00
+1,Operating Systems,CA1,14.00,20.00
+1,Operating Systems,CA2,14.00,20.00
+1,Operating Systems,Assignment,7.00,10.00
+1,Operating Systems,Mid-Semester,33.50,50.00
+1,Computer Organization and Architecture,CA1,14.00,20.00
+1,Computer Organization and Architecture,CA2,13.00,20.00
+1,Computer Organization and Architecture,Assignment,6.00,10.00
+1,Computer Organization and Architecture,Mid-Semester,33.50,50.00
+1,Discrete Mathematics,CA1,14.00,20.00
+1,Discrete Mathematics,CA2,15.50,20.00
+1,Discrete Mathematics,Assignment,7.50,10.00
+1,Discrete Mathematics,Mid-Semester,37.00,50.00
+1,Database Management Systems,CA1,14.50,20.00
+1,Database Management Systems,CA2,14.50,20.00
+1,Database Management Systems,Assignment,7.00,10.00
+1,Database Management Systems,Mid-Semester,36.50,50.00
+1,Formal Language and Automata Theory,CA1,16.00,20.00
+1,Formal Language and Automata Theory,CA2,13.00,20.00
+1,Formal Language and Automata Theory,Assignment,6.50,10.00
+1,Formal Language and Automata Theory,Mid-Semester,40.50,50.00
+2,Design and Analysis of Algorithms,CA1,16.50,20.00
+2,Design and Analysis of Algorithms,CA2,17.50,20.00
+2,Design and Analysis of Algorithms,Assignment,8.50,10.00
+2,Design and Analysis of Algorithms,Mid-Semester,36.50,50.00
+2,Operating Systems,CA1,19.50,20.00
+2,Operating Systems,CA2,18.50,20.00
+2,Operating Systems,Assignment,8.00,10.00
+2,Operating Systems,Mid-Semester,42.50,50.00
+2,Computer Organization and Architecture,CA1,16.00,20.00
+2,Computer Organization and Architecture,CA2,15.00,20.00
+2,Computer Organization and Architecture,Assignment,8.00,10.00
+2,Computer Organization and Architecture,Mid-Semester,41.50,50.00
+2,Discrete Mathematics,CA1,17.50,20.00
+2,Discrete Mathematics,CA2,17.00,20.00
+2,Discrete Mathematics,Assignment,8.00,10.00
+2,Discrete Mathematics,Mid-Semester,44.50,50.00
+2,Database Management Systems,CA1,14.00,20.00
+2,Database Management Systems,CA2,16.50,20.00
+2,Database Management Systems,Assignment,8.50,10.00
+2,Database Management Systems,Mid-Semester,37.00,50.00
+2,Formal Language and Automata Theory,CA1,13.50,20.00
+2,Formal Language and Automata Theory,CA2,15.00,20.00
+2,Formal Language and Automata Theory,Assignment,8.00,10.00
+2,Formal Language and Automata Theory,Mid-Semester,42.00,50.00
+3,Design and Analysis of Algorithms,CA1,20.00,20.00
+3,Design and Analysis of Algorithms,CA2,16.50,20.00
+3,Design and Analysis of Algorithms,Assignment,9.00,10.00
+3,Design and Analysis of Algorithms,Mid-Semester,46.50,50.00
+3,Operating Systems,CA1,17.00,20.00
+3,Operating Systems,CA2,13.50,20.00
+3,Operating Systems,Assignment,9.00,10.00
+3,Operating Systems,Mid-Semester,50.00,50.00
+3,Computer Organization and Architecture,CA1,18.50,20.00
+3,Computer Organization and Architecture,CA2,16.00,20.00
+3,Computer Organization and Architecture,Assignment,8.50,10.00
+3,Computer Organization and Architecture,Mid-Semester,43.50,50.00
+3,Discrete Mathematics,CA1,20.00,20.00
+3,Discrete Mathematics,CA2,18.00,20.00
+3,Discrete Mathematics,Assignment,8.50,10.00
+3,Discrete Mathematics,Mid-Semester,48.50,50.00
+3,Database Management Systems,CA1,17.00,20.00
+3,Database Management Systems,CA2,19.50,20.00
+3,Database Management Systems,Assignment,8.00,10.00
+3,Database Management Systems,Mid-Semester,41.00,50.00
+3,Formal Language and Automata Theory,CA1,18.00,20.00
+3,Formal Language and Automata Theory,CA2,19.00,20.00
+3,Formal Language and Automata Theory,Assignment,9.00,10.00
+3,Formal Language and Automata Theory,Mid-Semester,44.00,50.00
+4,Design and Analysis of Algorithms,CA1,12.50,20.00
+4,Design and Analysis of Algorithms,CA2,14.50,20.00
+4,Design and Analysis of Algorithms,Assignment,7.00,10.00
+4,Design and Analysis of Algorithms,Mid-Semester,36.50,50.00
+4,Operating Systems,CA1,15.50,20.00
+4,Operating Systems,CA2,14.50,20.00
+4,Operating Systems,Assignment,8.00,10.00
+4,Operating Systems,Mid-Semester,37.50,50.00
+4,Computer Organization and Architecture,CA1,14.00,20.00
+4,Computer Organization and Architecture,CA2,14.50,20.00
+4,Computer Organization and Architecture,Assignment,7.50,10.00
+4,Computer Organization and Architecture,Mid-Semester,39.50,50.00
+4,Discrete Mathematics,CA1,14.00,20.00
+4,Discrete Mathematics,CA2,14.50,20.00
+4,Discrete Mathematics,Assignment,6.50,10.00
+4,Discrete Mathematics,Mid-Semester,42.50,50.00
+4,Database Management Systems,CA1,17.00,20.00
+4,Database Management Systems,CA2,14.50,20.00
+4,Database Management Systems,Assignment,7.00,10.00
+4,Database Management Systems,Mid-Semester,33.00,50.00
+4,Formal Language and Automata Theory,CA1,15.00,20.00
+4,Formal Language and Automata Theory,CA2,15.00,20.00
+4,Formal Language and Automata Theory,Assignment,9.00,10.00
+4,Formal Language and Automata Theory,Mid-Semester,38.00,50.00
+5,Design and Analysis of Algorithms,CA1,13.00,20.00
+5,Design and Analysis of Algorithms,CA2,11.00,20.00
+5,Design and Analysis of Algorithms,Assignment,8.00,10.00
+5,Design and Analysis of Algorithms,Mid-Semester,36.00,50.00
+5,Operating Systems,CA1,12.00,20.00
+5,Operating Systems,CA2,14.50,20.00
+5,Operating Systems,Assignment,6.00,10.00
+5,Operating Systems,Mid-Semester,47.50,50.00
+5,Computer Organization and Architecture,CA1,15.50,20.00
+5,Computer Organization and Architecture,CA2,14.50,20.00
+5,Computer Organization and Architecture,Assignment,7.00,10.00
+5,Computer Organization and Architecture,Mid-Semester,27.00,50.00
+5,Discrete Mathematics,CA1,14.00,20.00
+5,Discrete Mathematics,CA2,12.00,20.00
+5,Discrete Mathematics,Assignment,7.50,10.00
+5,Discrete Mathematics,Mid-Semester,27.50,50.00
+5,Database Management Systems,CA1,12.50,20.00
+5,Database Management Systems,CA2,15.50,20.00
+5,Database Management Systems,Assignment,8.00,10.00
+5,Database Management Systems,Mid-Semester,30.00,50.00
+5,Formal Language and Automata Theory,CA1,11.00,20.00
+5,Formal Language and Automata Theory,CA2,14.50,20.00
+5,Formal Language and Automata Theory,Assignment,7.50,10.00
+5,Formal Language and Automata Theory,Mid-Semester,30.00,50.00
+6,Design and Analysis of Algorithms,CA1,14.00,20.00
+6,Design and Analysis of Algorithms,CA2,14.00,20.00
+6,Design and Analysis of Algorithms,Assignment,6.50,10.00
+6,Design and Analysis of Algorithms,Mid-Semester,34.50,50.00
+6,Operating Systems,CA1,17.00,20.00
+6,Operating Systems,CA2,16.00,20.00
+6,Operating Systems,Assignment,9.00,10.00
+6,Operating Systems,Mid-Semester,37.50,50.00
+6,Computer Organization and Architecture,CA1,15.00,20.00
+6,Computer Organization and Architecture,CA2,14.00,20.00
+6,Computer Organization and Architecture,Assignment,7.50,10.00
+6,Computer Organization and Architecture,Mid-Semester,33.50,50.00
+6,Discrete Mathematics,CA1,12.50,20.00
+6,Discrete Mathematics,CA2,16.00,20.00
+6,Discrete Mathematics,Assignment,8.50,10.00
+6,Discrete Mathematics,Mid-Semester,40.00,50.00
+6,Database Management Systems,CA1,17.50,20.00
+6,Database Management Systems,CA2,16.00,20.00
+6,Database Management Systems,Assignment,7.00,10.00
+6,Database Management Systems,Mid-Semester,39.00,50.00
+6,Formal Language and Automata Theory,CA1,14.50,20.00
+6,Formal Language and Automata Theory,CA2,13.50,20.00
+6,Formal Language and Automata Theory,Assignment,6.50,10.00
+6,Formal Language and Automata Theory,Mid-Semester,32.50,50.00
+7,Design and Analysis of Algorithms,CA1,16.00,20.00
+7,Design and Analysis of Algorithms,CA2,16.50,20.00
+7,Design and Analysis of Algorithms,Assignment,7.50,10.00
+7,Design and Analysis of Algorithms,Mid-Semester,45.00,50.00
+7,Operating Systems,CA1,15.50,20.00
+7,Operating Systems,CA2,16.00,20.00
+7,Operating Systems,Assignment,8.50,10.00
+7,Operating Systems,Mid-Semester,35.50,50.00
+7,Computer Organization and Architecture,CA1,13.00,20.00
+7,Computer Organization and Architecture,CA2,17.00,20.00
+7,Computer Organization and Architecture,Assignment,7.50,10.00
+7,Computer Organization and Architecture,Mid-Semester,44.50,50.00
+7,Discrete Mathematics,CA1,17.00,20.00
+7,Discrete Mathematics,CA2,18.00,20.00
+7,Discrete Mathematics,Assignment,8.50,10.00
+7,Discrete Mathematics,Mid-Semester,33.50,50.00
+7,Database Management Systems,CA1,16.50,20.00
+7,Database Management Systems,CA2,14.50,20.00
+7,Database Management Systems,Assignment,7.00,10.00
+7,Database Management Systems,Mid-Semester,36.50,50.00
+7,Formal Language and Automata Theory,CA1,17.00,20.00
+7,Formal Language and Automata Theory,CA2,17.00,20.00
+7,Formal Language and Automata Theory,Assignment,8.50,10.00
+7,Formal Language and Automata Theory,Mid-Semester,34.00,50.00
+8,Design and Analysis of Algorithms,CA1,14.50,20.00
+8,Design and Analysis of Algorithms,CA2,12.00,20.00
+8,Design and Analysis of Algorithms,Assignment,7.50,10.00
+8,Design and Analysis of Algorithms,Mid-Semester,40.50,50.00
+8,Operating Systems,CA1,15.50,20.00
+8,Operating Systems,CA2,17.00,20.00
+8,Operating Systems,Assignment,8.50,10.00
+8,Operating Systems,Mid-Semester,45.00,50.00
+8,Computer Organization and Architecture,CA1,14.50,20.00
+8,Computer Organization and Architecture,CA2,14.50,20.00
+8,Computer Organization and Architecture,Assignment,7.50,10.00
+8,Computer Organization and Architecture,Mid-Semester,45.50,50.00
+8,Discrete Mathematics,CA1,17.50,20.00
+8,Discrete Mathematics,CA2,15.50,20.00
+8,Discrete Mathematics,Assignment,8.00,10.00
+8,Discrete Mathematics,Mid-Semester,40.00,50.00
+8,Database Management Systems,CA1,16.00,20.00
+8,Database Management Systems,CA2,15.50,20.00
+8,Database Management Systems,Assignment,7.50,10.00
+8,Database Management Systems,Mid-Semester,34.50,50.00
+8,Formal Language and Automata Theory,CA1,14.50,20.00
+8,Formal Language and Automata Theory,CA2,17.50,20.00
+8,Formal Language and Automata Theory,Assignment,8.00,10.00
+8,Formal Language and Automata Theory,Mid-Semester,38.50,50.00
+9,Design and Analysis of Algorithms,CA1,11.50,20.00
+9,Design and Analysis of Algorithms,CA2,12.00,20.00
+9,Design and Analysis of Algorithms,Assignment,6.00,10.00
+9,Design and Analysis of Algorithms,Mid-Semester,27.00,50.00
+9,Operating Systems,CA1,13.50,20.00
+9,Operating Systems,CA2,13.50,20.00
+9,Operating Systems,Assignment,6.00,10.00
+9,Operating Systems,Mid-Semester,30.00,50.00
+9,Computer Organization and Architecture,CA1,11.50,20.00
+9,Computer Organization and Architecture,CA2,11.50,20.00
+9,Computer Organization and Architecture,Assignment,7.00,10.00
+9,Computer Organization and Architecture,Mid-Semester,24.00,50.00
+9,Discrete Mathematics,CA1,12.50,20.00
+9,Discrete Mathematics,CA2,12.00,20.00
+9,Discrete Mathematics,Assignment,6.00,10.00
+9,Discrete Mathematics,Mid-Semester,32.00,50.00
+9,Database Management Systems,CA1,14.00,20.00
+9,Database Management Systems,CA2,13.00,20.00
+9,Database Management Systems,Assignment,6.00,10.00
+9,Database Management Systems,Mid-Semester,29.50,50.00
+9,Formal Language and Automata Theory,CA1,12.00,20.00
+9,Formal Language and Automata Theory,CA2,13.00,20.00
+9,Formal Language and Automata Theory,Assignment,5.50,10.00
+9,Formal Language and Automata Theory,Mid-Semester,26.00,50.00
+10,Design and Analysis of Algorithms,CA1,11.00,20.00
+10,Design and Analysis of Algorithms,CA2,11.50,20.00
+10,Design and Analysis of Algorithms,Assignment,5.50,10.00
+10,Design and Analysis of Algorithms,Mid-Semester,36.50,50.00
+10,Operating Systems,CA1,13.00,20.00
+10,Operating Systems,CA2,12.50,20.00
+10,Operating Systems,Assignment,7.50,10.00
+10,Operating Systems,Mid-Semester,29.50,50.00
+10,Computer Organization and Architecture,CA1,14.00,20.00
+10,Computer Organization and Architecture,CA2,14.00,20.00
+10,Computer Organization and Architecture,Assignment,5.50,10.00
+10,Computer Organization and Architecture,Mid-Semester,26.50,50.00
+10,Discrete Mathematics,CA1,11.50,20.00
+10,Discrete Mathematics,CA2,14.50,20.00
+10,Discrete Mathematics,Assignment,7.50,10.00
+10,Discrete Mathematics,Mid-Semester,28.00,50.00
+10,Database Management Systems,CA1,15.00,20.00
+10,Database Management Systems,CA2,13.00,20.00
+10,Database Management Systems,Assignment,6.50,10.00
+10,Database Management Systems,Mid-Semester,32.00,50.00
+10,Formal Language and Automata Theory,CA1,12.00,20.00
+10,Formal Language and Automata Theory,CA2,10.00,20.00
+10,Formal Language and Automata Theory,Assignment,5.50,10.00
+10,Formal Language and Automata Theory,Mid-Semester,27.00,50.00
+11,Design and Analysis of Algorithms,CA1,15.50,20.00
+11,Design and Analysis of Algorithms,CA2,18.00,20.00
+11,Design and Analysis of Algorithms,Assignment,9.50,10.00
+11,Design and Analysis of Algorithms,Mid-Semester,36.50,50.00
+11,Operating Systems,CA1,12.50,20.00
+11,Operating Systems,CA2,14.50,20.00
+11,Operating Systems,Assignment,7.00,10.00
+11,Operating Systems,Mid-Semester,44.00,50.00
+11,Computer Organization and Architecture,CA1,16.00,20.00
+11,Computer Organization and Architecture,CA2,14.00,20.00
+11,Computer Organization and Architecture,Assignment,8.00,10.00
+11,Computer Organization and Architecture,Mid-Semester,39.50,50.00
+11,Discrete Mathematics,CA1,12.50,20.00
+11,Discrete Mathematics,CA2,14.00,20.00
+11,Discrete Mathematics,Assignment,7.00,10.00
+11,Discrete Mathematics,Mid-Semester,37.00,50.00
+11,Database Management Systems,CA1,14.50,20.00
+11,Database Management Systems,CA2,14.00,20.00
+11,Database Management Systems,Assignment,7.50,10.00
+11,Database Management Systems,Mid-Semester,34.50,50.00
+11,Formal Language and Automata Theory,CA1,13.50,20.00
+11,Formal Language and Automata Theory,CA2,17.00,20.00
+11,Formal Language and Automata Theory,Assignment,7.50,10.00
+11,Formal Language and Automata Theory,Mid-Semester,38.50,50.00
+12,Design and Analysis of Algorithms,CA1,12.50,20.00
+12,Design and Analysis of Algorithms,CA2,14.50,20.00
+12,Design and Analysis of Algorithms,Assignment,8.00,10.00
+12,Design and Analysis of Algorithms,Mid-Semester,32.00,50.00
+12,Operating Systems,CA1,16.50,20.00
+12,Operating Systems,CA2,14.50,20.00
+12,Operating Systems,Assignment,8.00,10.00
+12,Operating Systems,Mid-Semester,37.50,50.00
+12,Computer Organization and Architecture,CA1,15.00,20.00
+12,Computer Organization and Architecture,CA2,16.50,20.00
+12,Computer Organization and Architecture,Assignment,7.00,10.00
+12,Computer Organization and Architecture,Mid-Semester,42.50,50.00
+12,Discrete Mathematics,CA1,13.50,20.00
+12,Discrete Mathematics,CA2,13.50,20.00
+12,Discrete Mathematics,Assignment,8.00,10.00
+12,Discrete Mathematics,Mid-Semester,33.00,50.00
+12,Database Management Systems,CA1,14.00,20.00
+12,Database Management Systems,CA2,16.00,20.00
+12,Database Management Systems,Assignment,8.00,10.00
+12,Database Management Systems,Mid-Semester,30.00,50.00
+12,Formal Language and Automata Theory,CA1,15.50,20.00
+12,Formal Language and Automata Theory,CA2,17.50,20.00
+12,Formal Language and Automata Theory,Assignment,8.00,10.00
+12,Formal Language and Automata Theory,Mid-Semester,36.00,50.00
+13,Design and Analysis of Algorithms,CA1,17.00,20.00
+13,Design and Analysis of Algorithms,CA2,17.00,20.00
+13,Design and Analysis of Algorithms,Assignment,8.00,10.00
+13,Design and Analysis of Algorithms,Mid-Semester,43.00,50.00
+13,Operating Systems,CA1,17.50,20.00
+13,Operating Systems,CA2,18.00,20.00
+13,Operating Systems,Assignment,10.00,10.00
+13,Operating Systems,Mid-Semester,44.00,50.00
+13,Computer Organization and Architecture,CA1,16.00,20.00
+13,Computer Organization and Architecture,CA2,19.50,20.00
+13,Computer Organization and Architecture,Assignment,8.00,10.00
+13,Computer Organization and Architecture,Mid-Semester,43.00,50.00
+13,Discrete Mathematics,CA1,18.50,20.00
+13,Discrete Mathematics,CA2,18.00,20.00
+13,Discrete Mathematics,Assignment,8.50,10.00
+13,Discrete Mathematics,Mid-Semester,45.50,50.00
+13,Database Management Systems,CA1,20.00,20.00
+13,Database Management Systems,CA2,16.50,20.00
+13,Database Management Systems,Assignment,8.50,10.00
+13,Database Management Systems,Mid-Semester,47.50,50.00
+13,Formal Language and Automata Theory,CA1,19.50,20.00
+13,Formal Language and Automata Theory,CA2,19.50,20.00
+13,Formal Language and Automata Theory,Assignment,10.00,10.00
+13,Formal Language and Automata Theory,Mid-Semester,39.00,50.00
+14,Design and Analysis of Algorithms,CA1,14.50,20.00
+14,Design and Analysis of Algorithms,CA2,16.00,20.00
+14,Design and Analysis of Algorithms,Assignment,8.00,10.00
+14,Design and Analysis of Algorithms,Mid-Semester,44.00,50.00
+14,Operating Systems,CA1,16.50,20.00
+14,Operating Systems,CA2,15.50,20.00
+14,Operating Systems,Assignment,8.00,10.00
+14,Operating Systems,Mid-Semester,38.50,50.00
+14,Computer Organization and Architecture,CA1,15.00,20.00
+14,Computer Organization and Architecture,CA2,15.50,20.00
+14,Computer Organization and Architecture,Assignment,7.00,10.00
+14,Computer Organization and Architecture,Mid-Semester,34.00,50.00
+14,Discrete Mathematics,CA1,14.00,20.00
+14,Discrete Mathematics,CA2,16.50,20.00
+14,Discrete Mathematics,Assignment,8.50,10.00
+14,Discrete Mathematics,Mid-Semester,41.50,50.00
+14,Database Management Systems,CA1,17.00,20.00
+14,Database Management Systems,CA2,17.00,20.00
+14,Database Management Systems,Assignment,8.00,10.00
+14,Database Management Systems,Mid-Semester,41.50,50.00
+14,Formal Language and Automata Theory,CA1,13.50,20.00
+14,Formal Language and Automata Theory,CA2,14.50,20.00
+14,Formal Language and Automata Theory,Assignment,7.00,10.00
+14,Formal Language and Automata Theory,Mid-Semester,39.50,50.00
+15,Design and Analysis of Algorithms,CA1,14.00,20.00
+15,Design and Analysis of Algorithms,CA2,14.50,20.00
+15,Design and Analysis of Algorithms,Assignment,7.50,10.00
+15,Design and Analysis of Algorithms,Mid-Semester,42.00,50.00
+15,Operating Systems,CA1,13.00,20.00
+15,Operating Systems,CA2,13.00,20.00
+15,Operating Systems,Assignment,7.50,10.00
+15,Operating Systems,Mid-Semester,31.50,50.00
+15,Computer Organization and Architecture,CA1,15.50,20.00
+15,Computer Organization and Architecture,CA2,14.00,20.00
+15,Computer Organization and Architecture,Assignment,7.50,10.00
+15,Computer Organization and Architecture,Mid-Semester,31.00,50.00
+15,Discrete Mathematics,CA1,15.50,20.00
+15,Discrete Mathematics,CA2,14.00,20.00
+15,Discrete Mathematics,Assignment,6.50,10.00
+15,Discrete Mathematics,Mid-Semester,44.00,50.00
+15,Database Management Systems,CA1,16.00,20.00
+15,Database Management Systems,CA2,20.00,20.00
+15,Database Management Systems,Assignment,8.00,10.00
+15,Database Management Systems,Mid-Semester,36.50,50.00
+15,Formal Language and Automata Theory,CA1,15.50,20.00
+15,Formal Language and Automata Theory,CA2,17.50,20.00
+15,Formal Language and Automata Theory,Assignment,7.50,10.00
+15,Formal Language and Automata Theory,Mid-Semester,39.50,50.00
+16,Design and Analysis of Algorithms,CA1,16.00,20.00
+16,Design and Analysis of Algorithms,CA2,14.00,20.00
+16,Design and Analysis of Algorithms,Assignment,7.50,10.00
+16,Design and Analysis of Algorithms,Mid-Semester,36.50,50.00
+16,Operating Systems,CA1,13.50,20.00
+16,Operating Systems,CA2,16.50,20.00
+16,Operating Systems,Assignment,8.00,10.00
+16,Operating Systems,Mid-Semester,39.00,50.00
+16,Computer Organization and Architecture,CA1,13.50,20.00
+16,Computer Organization and Architecture,CA2,12.00,20.00
+16,Computer Organization and Architecture,Assignment,7.50,10.00
+16,Computer Organization and Architecture,Mid-Semester,36.50,50.00
+16,Discrete Mathematics,CA1,13.00,20.00
+16,Discrete Mathematics,CA2,15.00,20.00
+16,Discrete Mathematics,Assignment,6.50,10.00
+16,Discrete Mathematics,Mid-Semester,38.00,50.00
+16,Database Management Systems,CA1,15.50,20.00
+16,Database Management Systems,CA2,15.50,20.00
+16,Database Management Systems,Assignment,8.00,10.00
+16,Database Management Systems,Mid-Semester,38.50,50.00
+16,Formal Language and Automata Theory,CA1,14.00,20.00
+16,Formal Language and Automata Theory,CA2,15.00,20.00
+16,Formal Language and Automata Theory,Assignment,7.50,10.00
+16,Formal Language and Automata Theory,Mid-Semester,37.50,50.00
+17,Design and Analysis of Algorithms,CA1,17.50,20.00
+17,Design and Analysis of Algorithms,CA2,18.00,20.00
+17,Design and Analysis of Algorithms,Assignment,10.00,10.00
+17,Design and Analysis of Algorithms,Mid-Semester,34.50,50.00
+17,Operating Systems,CA1,18.50,20.00
+17,Operating Systems,CA2,17.50,20.00
+17,Operating Systems,Assignment,10.00,10.00
+17,Operating Systems,Mid-Semester,47.50,50.00
+17,Computer Organization and Architecture,CA1,15.50,20.00
+17,Computer Organization and Architecture,CA2,18.50,20.00
+17,Computer Organization and Architecture,Assignment,8.50,10.00
+17,Computer Organization and Architecture,Mid-Semester,48.00,50.00
+17,Discrete Mathematics,CA1,16.50,20.00
+17,Discrete Mathematics,CA2,18.00,20.00
+17,Discrete Mathematics,Assignment,9.00,10.00
+17,Discrete Mathematics,Mid-Semester,44.50,50.00
+17,Database Management Systems,CA1,17.50,20.00
+17,Database Management Systems,CA2,15.50,20.00
+17,Database Management Systems,Assignment,9.50,10.00
+17,Database Management Systems,Mid-Semester,49.50,50.00
+17,Formal Language and Automata Theory,CA1,17.00,20.00
+17,Formal Language and Automata Theory,CA2,15.50,20.00
+17,Formal Language and Automata Theory,Assignment,8.50,10.00
+17,Formal Language and Automata Theory,Mid-Semester,44.50,50.00
+18,Design and Analysis of Algorithms,CA1,15.00,20.00
+18,Design and Analysis of Algorithms,CA2,15.00,20.00
+18,Design and Analysis of Algorithms,Assignment,8.50,10.00
+18,Design and Analysis of Algorithms,Mid-Semester,34.00,50.00
+18,Operating Systems,CA1,15.00,20.00
+18,Operating Systems,CA2,13.50,20.00
+18,Operating Systems,Assignment,7.50,10.00
+18,Operating Systems,Mid-Semester,37.50,50.00
+18,Computer Organization and Architecture,CA1,15.00,20.00
+18,Computer Organization and Architecture,CA2,15.00,20.00
+18,Computer Organization and Architecture,Assignment,9.50,10.00
+18,Computer Organization and Architecture,Mid-Semester,39.50,50.00
+18,Discrete Mathematics,CA1,15.50,20.00
+18,Discrete Mathematics,CA2,18.50,20.00
+18,Discrete Mathematics,Assignment,8.00,10.00
+18,Discrete Mathematics,Mid-Semester,33.00,50.00
+18,Database Management Systems,CA1,16.00,20.00
+18,Database Management Systems,CA2,14.00,20.00
+18,Database Management Systems,Assignment,9.00,10.00
+18,Database Management Systems,Mid-Semester,34.50,50.00
+18,Formal Language and Automata Theory,CA1,15.00,20.00
+18,Formal Language and Automata Theory,CA2,13.50,20.00
+18,Formal Language and Automata Theory,Assignment,8.00,10.00
+18,Formal Language and Automata Theory,Mid-Semester,35.50,50.00
+19,Design and Analysis of Algorithms,CA1,13.50,20.00
+19,Design and Analysis of Algorithms,CA2,13.50,20.00
+19,Design and Analysis of Algorithms,Assignment,6.50,10.00
+19,Design and Analysis of Algorithms,Mid-Semester,38.00,50.00
+19,Operating Systems,CA1,15.00,20.00
+19,Operating Systems,CA2,14.00,20.00
+19,Operating Systems,Assignment,6.00,10.00
+19,Operating Systems,Mid-Semester,30.50,50.00
+19,Computer Organization and Architecture,CA1,14.00,20.00
+19,Computer Organization and Architecture,CA2,17.00,20.00
+19,Computer Organization and Architecture,Assignment,6.50,10.00
+19,Computer Organization and Architecture,Mid-Semester,31.00,50.00
+19,Discrete Mathematics,CA1,12.50,20.00
+19,Discrete Mathematics,CA2,12.00,20.00
+19,Discrete Mathematics,Assignment,6.00,10.00
+19,Discrete Mathematics,Mid-Semester,33.00,50.00
+19,Database Management Systems,CA1,15.50,20.00
+19,Database Management Systems,CA2,13.50,20.00
+19,Database Management Systems,Assignment,6.50,10.00
+19,Database Management Systems,Mid-Semester,28.00,50.00
+19,Formal Language and Automata Theory,CA1,14.00,20.00
+19,Formal Language and Automata Theory,CA2,13.50,20.00
+19,Formal Language and Automata Theory,Assignment,6.00,10.00
+19,Formal Language and Automata Theory,Mid-Semester,30.00,50.00
+20,Design and Analysis of Algorithms,CA1,13.00,20.00
+20,Design and Analysis of Algorithms,CA2,14.50,20.00
+20,Design and Analysis of Algorithms,Assignment,7.00,10.00
+20,Design and Analysis of Algorithms,Mid-Semester,33.50,50.00
+20,Operating Systems,CA1,13.00,20.00
+20,Operating Systems,CA2,13.50,20.00
+20,Operating Systems,Assignment,6.50,10.00
+20,Operating Systems,Mid-Semester,40.50,50.00
+20,Computer Organization and Architecture,CA1,11.50,20.00
+20,Computer Organization and Architecture,CA2,12.50,20.00
+20,Computer Organization and Architecture,Assignment,7.50,10.00
+20,Computer Organization and Architecture,Mid-Semester,31.50,50.00
+20,Discrete Mathematics,CA1,15.00,20.00
+20,Discrete Mathematics,CA2,13.00,20.00
+20,Discrete Mathematics,Assignment,6.50,10.00
+20,Discrete Mathematics,Mid-Semester,32.00,50.00
+20,Database Management Systems,CA1,12.00,20.00
+20,Database Management Systems,CA2,12.50,20.00
+20,Database Management Systems,Assignment,8.50,10.00
+20,Database Management Systems,Mid-Semester,37.00,50.00
+20,Formal Language and Automata Theory,CA1,14.00,20.00
+20,Formal Language and Automata Theory,CA2,14.50,20.00
+20,Formal Language and Automata Theory,Assignment,7.00,10.00
+20,Formal Language and Automata Theory,Mid-Semester,36.50,50.00
+21,Design and Analysis of Algorithms,CA1,16.00,20.00
+21,Design and Analysis of Algorithms,CA2,16.00,20.00
+21,Design and Analysis of Algorithms,Assignment,9.00,10.00
+21,Design and Analysis of Algorithms,Mid-Semester,39.50,50.00
+21,Operating Systems,CA1,14.00,20.00
+21,Operating Systems,CA2,15.50,20.00
+21,Operating Systems,Assignment,7.50,10.00
+21,Operating Systems,Mid-Semester,41.50,50.00
+21,Computer Organization and Architecture,CA1,15.00,20.00
+21,Computer Organization and Architecture,CA2,14.50,20.00
+21,Computer Organization and Architecture,Assignment,8.00,10.00
+21,Computer Organization and Architecture,Mid-Semester,46.00,50.00
+21,Discrete Mathematics,CA1,16.00,20.00
+21,Discrete Mathematics,CA2,16.50,20.00
+21,Discrete Mathematics,Assignment,8.00,10.00
+21,Discrete Mathematics,Mid-Semester,41.50,50.00
+21,Database Management Systems,CA1,17.00,20.00
+21,Database Management Systems,CA2,18.00,20.00
+21,Database Management Systems,Assignment,7.00,10.00
+21,Database Management Systems,Mid-Semester,44.50,50.00
+21,Formal Language and Automata Theory,CA1,16.50,20.00
+21,Formal Language and Automata Theory,CA2,16.00,20.00
+21,Formal Language and Automata Theory,Assignment,10.00,10.00
+21,Formal Language and Automata Theory,Mid-Semester,40.00,50.00
+22,Design and Analysis of Algorithms,CA1,19.00,20.00
+22,Design and Analysis of Algorithms,CA2,18.00,20.00
+22,Design and Analysis of Algorithms,Assignment,7.50,10.00
+22,Design and Analysis of Algorithms,Mid-Semester,43.00,50.00
+22,Operating Systems,CA1,17.50,20.00
+22,Operating Systems,CA2,16.00,20.00
+22,Operating Systems,Assignment,6.50,10.00
+22,Operating Systems,Mid-Semester,40.00,50.00
+22,Computer Organization and Architecture,CA1,16.50,20.00
+22,Computer Organization and Architecture,CA2,15.00,20.00
+22,Computer Organization and Architecture,Assignment,9.50,10.00
+22,Computer Organization and Architecture,Mid-Semester,40.50,50.00
+22,Discrete Mathematics,CA1,15.50,20.00
+22,Discrete Mathematics,CA2,15.50,20.00
+22,Discrete Mathematics,Assignment,7.50,10.00
+22,Discrete Mathematics,Mid-Semester,37.50,50.00
+22,Database Management Systems,CA1,16.00,20.00
+22,Database Management Systems,CA2,16.50,20.00
+22,Database Management Systems,Assignment,7.50,10.00
+22,Database Management Systems,Mid-Semester,39.50,50.00
+22,Formal Language and Automata Theory,CA1,14.50,20.00
+22,Formal Language and Automata Theory,CA2,17.00,20.00
+22,Formal Language and Automata Theory,Assignment,7.50,10.00
+22,Formal Language and Automata Theory,Mid-Semester,41.50,50.00
+23,Design and Analysis of Algorithms,CA1,13.00,20.00
+23,Design and Analysis of Algorithms,CA2,13.50,20.00
+23,Design and Analysis of Algorithms,Assignment,7.50,10.00
+23,Design and Analysis of Algorithms,Mid-Semester,31.50,50.00
+23,Operating Systems,CA1,17.50,20.00
+23,Operating Systems,CA2,14.00,20.00
+23,Operating Systems,Assignment,7.00,10.00
+23,Operating Systems,Mid-Semester,32.50,50.00
+23,Computer Organization and Architecture,CA1,16.50,20.00
+23,Computer Organization and Architecture,CA2,16.00,20.00
+23,Computer Organization and Architecture,Assignment,7.50,10.00
+23,Computer Organization and Architecture,Mid-Semester,30.50,50.00
+23,Discrete Mathematics,CA1,13.50,20.00
+23,Discrete Mathematics,CA2,15.00,20.00
+23,Discrete Mathematics,Assignment,6.50,10.00
+23,Discrete Mathematics,Mid-Semester,31.00,50.00
+23,Database Management Systems,CA1,13.00,20.00
+23,Database Management Systems,CA2,13.50,20.00
+23,Database Management Systems,Assignment,7.50,10.00
+23,Database Management Systems,Mid-Semester,34.00,50.00
+23,Formal Language and Automata Theory,CA1,15.50,20.00
+23,Formal Language and Automata Theory,CA2,19.00,20.00
+23,Formal Language and Automata Theory,Assignment,9.00,10.00
+23,Formal Language and Automata Theory,Mid-Semester,34.50,50.00
+24,Design and Analysis of Algorithms,CA1,15.50,20.00
+24,Design and Analysis of Algorithms,CA2,15.00,20.00
+24,Design and Analysis of Algorithms,Assignment,7.50,10.00
+24,Design and Analysis of Algorithms,Mid-Semester,41.00,50.00
+24,Operating Systems,CA1,14.50,20.00
+24,Operating Systems,CA2,14.50,20.00
+24,Operating Systems,Assignment,7.50,10.00
+24,Operating Systems,Mid-Semester,37.50,50.00
+24,Computer Organization and Architecture,CA1,17.00,20.00
+24,Computer Organization and Architecture,CA2,16.00,20.00
+24,Computer Organization and Architecture,Assignment,6.50,10.00
+24,Computer Organization and Architecture,Mid-Semester,36.50,50.00
+24,Discrete Mathematics,CA1,13.50,20.00
+24,Discrete Mathematics,CA2,16.00,20.00
+24,Discrete Mathematics,Assignment,7.50,10.00
+24,Discrete Mathematics,Mid-Semester,40.00,50.00
+24,Database Management Systems,CA1,15.50,20.00
+24,Database Management Systems,CA2,13.00,20.00
+24,Database Management Systems,Assignment,8.00,10.00
+24,Database Management Systems,Mid-Semester,39.50,50.00
+24,Formal Language and Automata Theory,CA1,15.50,20.00
+24,Formal Language and Automata Theory,CA2,13.00,20.00
+24,Formal Language and Automata Theory,Assignment,7.50,10.00
+24,Formal Language and Automata Theory,Mid-Semester,34.50,50.00
+25,Design and Analysis of Algorithms,CA1,14.00,20.00
+25,Design and Analysis of Algorithms,CA2,15.50,20.00
+25,Design and Analysis of Algorithms,Assignment,7.50,10.00
+25,Design and Analysis of Algorithms,Mid-Semester,34.00,50.00
+25,Operating Systems,CA1,13.00,20.00
+25,Operating Systems,CA2,12.00,20.00
+25,Operating Systems,Assignment,7.50,10.00
+25,Operating Systems,Mid-Semester,42.50,50.00
+25,Computer Organization and Architecture,CA1,15.50,20.00
+25,Computer Organization and Architecture,CA2,12.50,20.00
+25,Computer Organization and Architecture,Assignment,7.00,10.00
+25,Computer Organization and Architecture,Mid-Semester,40.00,50.00
+25,Discrete Mathematics,CA1,18.00,20.00
+25,Discrete Mathematics,CA2,17.50,20.00
+25,Discrete Mathematics,Assignment,8.00,10.00
+25,Discrete Mathematics,Mid-Semester,40.00,50.00
+25,Database Management Systems,CA1,13.50,20.00
+25,Database Management Systems,CA2,14.50,20.00
+25,Database Management Systems,Assignment,7.50,10.00
+25,Database Management Systems,Mid-Semester,35.00,50.00
+25,Formal Language and Automata Theory,CA1,15.50,20.00
+25,Formal Language and Automata Theory,CA2,15.00,20.00
+25,Formal Language and Automata Theory,Assignment,8.00,10.00
+25,Formal Language and Automata Theory,Mid-Semester,43.50,50.00
+26,Design and Analysis of Algorithms,CA1,17.00,20.00
+26,Design and Analysis of Algorithms,CA2,16.50,20.00
+26,Design and Analysis of Algorithms,Assignment,7.50,10.00
+26,Design and Analysis of Algorithms,Mid-Semester,34.00,50.00
+26,Operating Systems,CA1,15.50,20.00
+26,Operating Systems,CA2,16.50,20.00
+26,Operating Systems,Assignment,7.00,10.00
+26,Operating Systems,Mid-Semester,44.00,50.00
+26,Computer Organization and Architecture,CA1,16.00,20.00
+26,Computer Organization and Architecture,CA2,17.00,20.00
+26,Computer Organization and Architecture,Assignment,8.00,10.00
+26,Computer Organization and Architecture,Mid-Semester,36.50,50.00
+26,Discrete Mathematics,CA1,19.00,20.00
+26,Discrete Mathematics,CA2,14.50,20.00
+26,Discrete Mathematics,Assignment,8.50,10.00
+26,Discrete Mathematics,Mid-Semester,38.00,50.00
+26,Database Management Systems,CA1,16.50,20.00
+26,Database Management Systems,CA2,15.00,20.00
+26,Database Management Systems,Assignment,8.00,10.00
+26,Database Management Systems,Mid-Semester,44.00,50.00
+26,Formal Language and Automata Theory,CA1,19.50,20.00
+26,Formal Language and Automata Theory,CA2,15.50,20.00
+26,Formal Language and Automata Theory,Assignment,8.50,10.00
+26,Formal Language and Automata Theory,Mid-Semester,45.00,50.00
+27,Design and Analysis of Algorithms,CA1,16.00,20.00
+27,Design and Analysis of Algorithms,CA2,18.00,20.00
+27,Design and Analysis of Algorithms,Assignment,8.00,10.00
+27,Design and Analysis of Algorithms,Mid-Semester,44.50,50.00
+27,Operating Systems,CA1,17.50,20.00
+27,Operating Systems,CA2,19.00,20.00
+27,Operating Systems,Assignment,9.00,10.00
+27,Operating Systems,Mid-Semester,38.50,50.00
+27,Computer Organization and Architecture,CA1,17.50,20.00
+27,Computer Organization and Architecture,CA2,15.00,20.00
+27,Computer Organization and Architecture,Assignment,9.00,10.00
+27,Computer Organization and Architecture,Mid-Semester,47.00,50.00
+27,Discrete Mathematics,CA1,16.50,20.00
+27,Discrete Mathematics,CA2,15.00,20.00
+27,Discrete Mathematics,Assignment,8.50,10.00
+27,Discrete Mathematics,Mid-Semester,40.00,50.00
+27,Database Management Systems,CA1,15.00,20.00
+27,Database Management Systems,CA2,16.50,20.00
+27,Database Management Systems,Assignment,9.50,10.00
+27,Database Management Systems,Mid-Semester,41.00,50.00
+27,Formal Language and Automata Theory,CA1,16.50,20.00
+27,Formal Language and Automata Theory,CA2,16.00,20.00
+27,Formal Language and Automata Theory,Assignment,7.00,10.00
+27,Formal Language and Automata Theory,Mid-Semester,39.00,50.00
+28,Design and Analysis of Algorithms,CA1,15.50,20.00
+28,Design and Analysis of Algorithms,CA2,15.50,20.00
+28,Design and Analysis of Algorithms,Assignment,7.50,10.00
+28,Design and Analysis of Algorithms,Mid-Semester,30.50,50.00
+28,Operating Systems,CA1,16.50,20.00
+28,Operating Systems,CA2,16.00,20.00
+28,Operating Systems,Assignment,8.00,10.00
+28,Operating Systems,Mid-Semester,41.50,50.00
+28,Computer Organization and Architecture,CA1,14.00,20.00
+28,Computer Organization and Architecture,CA2,14.00,20.00
+28,Computer Organization and Architecture,Assignment,7.50,10.00
+28,Computer Organization and Architecture,Mid-Semester,43.00,50.00
+28,Discrete Mathematics,CA1,13.50,20.00
+28,Discrete Mathematics,CA2,15.50,20.00
+28,Discrete Mathematics,Assignment,7.50,10.00
+28,Discrete Mathematics,Mid-Semester,41.50,50.00
+28,Database Management Systems,CA1,18.50,20.00
+28,Database Management Systems,CA2,16.00,20.00
+28,Database Management Systems,Assignment,7.50,10.00
+28,Database Management Systems,Mid-Semester,41.50,50.00
+28,Formal Language and Automata Theory,CA1,15.00,20.00
+28,Formal Language and Automata Theory,CA2,13.50,20.00
+28,Formal Language and Automata Theory,Assignment,8.50,10.00
+28,Formal Language and Automata Theory,Mid-Semester,37.00,50.00
+29,Design and Analysis of Algorithms,CA1,13.50,20.00
+29,Design and Analysis of Algorithms,CA2,10.50,20.00
+29,Design and Analysis of Algorithms,Assignment,7.00,10.00
+29,Design and Analysis of Algorithms,Mid-Semester,26.50,50.00
+29,Operating Systems,CA1,14.00,20.00
+29,Operating Systems,CA2,10.00,20.00
+29,Operating Systems,Assignment,7.00,10.00
+29,Operating Systems,Mid-Semester,30.00,50.00
+29,Computer Organization and Architecture,CA1,10.00,20.00
+29,Computer Organization and Architecture,CA2,12.00,20.00
+29,Computer Organization and Architecture,Assignment,6.50,10.00
+29,Computer Organization and Architecture,Mid-Semester,27.00,50.00
+29,Discrete Mathematics,CA1,12.00,20.00
+29,Discrete Mathematics,CA2,13.00,20.00
+29,Discrete Mathematics,Assignment,6.00,10.00
+29,Discrete Mathematics,Mid-Semester,20.50,50.00
+29,Database Management Systems,CA1,11.00,20.00
+29,Database Management Systems,CA2,12.00,20.00
+29,Database Management Systems,Assignment,6.00,10.00
+29,Database Management Systems,Mid-Semester,32.50,50.00
+29,Formal Language and Automata Theory,CA1,11.50,20.00
+29,Formal Language and Automata Theory,CA2,16.00,20.00
+29,Formal Language and Automata Theory,Assignment,7.00,10.00
+29,Formal Language and Automata Theory,Mid-Semester,32.50,50.00
+30,Design and Analysis of Algorithms,CA1,18.00,20.00
+30,Design and Analysis of Algorithms,CA2,18.00,20.00
+30,Design and Analysis of Algorithms,Assignment,8.50,10.00
+30,Design and Analysis of Algorithms,Mid-Semester,39.50,50.00
+30,Operating Systems,CA1,18.50,20.00
+30,Operating Systems,CA2,17.50,20.00
+30,Operating Systems,Assignment,7.00,10.00
+30,Operating Systems,Mid-Semester,39.00,50.00
+30,Computer Organization and Architecture,CA1,18.00,20.00
+30,Computer Organization and Architecture,CA2,17.50,20.00
+30,Computer Organization and Architecture,Assignment,9.00,10.00
+30,Computer Organization and Architecture,Mid-Semester,45.00,50.00
+30,Discrete Mathematics,CA1,17.00,20.00
+30,Discrete Mathematics,CA2,19.00,20.00
+30,Discrete Mathematics,Assignment,8.00,10.00
+30,Discrete Mathematics,Mid-Semester,41.00,50.00
+30,Database Management Systems,CA1,17.00,20.00
+30,Database Management Systems,CA2,18.00,20.00
+30,Database Management Systems,Assignment,9.00,10.00
+30,Database Management Systems,Mid-Semester,47.00,50.00
+30,Formal Language and Automata Theory,CA1,16.00,20.00
+30,Formal Language and Automata Theory,CA2,18.00,20.00
+30,Formal Language and Automata Theory,Assignment,8.50,10.00
+30,Formal Language and Automata Theory,Mid-Semester,37.50,50.00
+31,Design and Analysis of Algorithms,CA1,13.00,20.00
+31,Design and Analysis of Algorithms,CA2,16.00,20.00
+31,Design and Analysis of Algorithms,Assignment,7.00,10.00
+31,Design and Analysis of Algorithms,Mid-Semester,31.50,50.00
+31,Operating Systems,CA1,10.00,20.00
+31,Operating Systems,CA2,12.50,20.00
+31,Operating Systems,Assignment,6.00,10.00
+31,Operating Systems,Mid-Semester,34.00,50.00
+31,Computer Organization and Architecture,CA1,16.50,20.00
+31,Computer Organization and Architecture,CA2,14.50,20.00
+31,Computer Organization and Architecture,Assignment,7.00,10.00
+31,Computer Organization and Architecture,Mid-Semester,30.50,50.00
+31,Discrete Mathematics,CA1,11.50,20.00
+31,Discrete Mathematics,CA2,13.00,20.00
+31,Discrete Mathematics,Assignment,6.00,10.00
+31,Discrete Mathematics,Mid-Semester,43.50,50.00
+31,Database Management Systems,CA1,13.00,20.00
+31,Database Management Systems,CA2,13.00,20.00
+31,Database Management Systems,Assignment,7.50,10.00
+31,Database Management Systems,Mid-Semester,34.50,50.00
+31,Formal Language and Automata Theory,CA1,11.00,20.00
+31,Formal Language and Automata Theory,CA2,14.50,20.00
+31,Formal Language and Automata Theory,Assignment,6.00,10.00
+31,Formal Language and Automata Theory,Mid-Semester,27.00,50.00
+32,Design and Analysis of Algorithms,CA1,14.00,20.00
+32,Design and Analysis of Algorithms,CA2,14.50,20.00
+32,Design and Analysis of Algorithms,Assignment,6.50,10.00
+32,Design and Analysis of Algorithms,Mid-Semester,36.50,50.00
+32,Operating Systems,CA1,15.50,20.00
+32,Operating Systems,CA2,13.00,20.00
+32,Operating Systems,Assignment,6.00,10.00
+32,Operating Systems,Mid-Semester,27.50,50.00
+32,Computer Organization and Architecture,CA1,14.50,20.00
+32,Computer Organization and Architecture,CA2,16.00,20.00
+32,Computer Organization and Architecture,Assignment,8.00,10.00
+32,Computer Organization and Architecture,Mid-Semester,41.00,50.00
+32,Discrete Mathematics,CA1,17.00,20.00
+32,Discrete Mathematics,CA2,14.50,20.00
+32,Discrete Mathematics,Assignment,8.00,10.00
+32,Discrete Mathematics,Mid-Semester,30.50,50.00
+32,Database Management Systems,CA1,15.50,20.00
+32,Database Management Systems,CA2,15.00,20.00
+32,Database Management Systems,Assignment,7.00,10.00
+32,Database Management Systems,Mid-Semester,34.00,50.00
+32,Formal Language and Automata Theory,CA1,12.50,20.00
+32,Formal Language and Automata Theory,CA2,14.50,20.00
+32,Formal Language and Automata Theory,Assignment,8.00,10.00
+32,Formal Language and Automata Theory,Mid-Semester,34.50,50.00
+33,Design and Analysis of Algorithms,CA1,13.00,20.00
+33,Design and Analysis of Algorithms,CA2,11.50,20.00
+33,Design and Analysis of Algorithms,Assignment,6.50,10.00
+33,Design and Analysis of Algorithms,Mid-Semester,27.00,50.00
+33,Operating Systems,CA1,12.50,20.00
+33,Operating Systems,CA2,11.50,20.00
+33,Operating Systems,Assignment,6.00,10.00
+33,Operating Systems,Mid-Semester,28.00,50.00
+33,Computer Organization and Architecture,CA1,11.00,20.00
+33,Computer Organization and Architecture,CA2,12.00,20.00
+33,Computer Organization and Architecture,Assignment,7.00,10.00
+33,Computer Organization and Architecture,Mid-Semester,37.00,50.00
+33,Discrete Mathematics,CA1,11.00,20.00
+33,Discrete Mathematics,CA2,12.50,20.00
+33,Discrete Mathematics,Assignment,6.00,10.00
+33,Discrete Mathematics,Mid-Semester,29.50,50.00
+33,Database Management Systems,CA1,10.00,20.00
+33,Database Management Systems,CA2,12.50,20.00
+33,Database Management Systems,Assignment,5.50,10.00
+33,Database Management Systems,Mid-Semester,34.50,50.00
+33,Formal Language and Automata Theory,CA1,13.00,20.00
+33,Formal Language and Automata Theory,CA2,13.00,20.00
+33,Formal Language and Automata Theory,Assignment,4.00,10.00
+33,Formal Language and Automata Theory,Mid-Semester,32.00,50.00
+34,Design and Analysis of Algorithms,CA1,17.00,20.00
+34,Design and Analysis of Algorithms,CA2,14.50,20.00
+34,Design and Analysis of Algorithms,Assignment,9.00,10.00
+34,Design and Analysis of Algorithms,Mid-Semester,41.00,50.00
+34,Operating Systems,CA1,15.50,20.00
+34,Operating Systems,CA2,14.50,20.00
+34,Operating Systems,Assignment,7.00,10.00
+34,Operating Systems,Mid-Semester,37.50,50.00
+34,Computer Organization and Architecture,CA1,20.00,20.00
+34,Computer Organization and Architecture,CA2,16.00,20.00
+34,Computer Organization and Architecture,Assignment,8.00,10.00
+34,Computer Organization and Architecture,Mid-Semester,37.00,50.00
+34,Discrete Mathematics,CA1,14.50,20.00
+34,Discrete Mathematics,CA2,14.50,20.00
+34,Discrete Mathematics,Assignment,7.00,10.00
+34,Discrete Mathematics,Mid-Semester,41.50,50.00
+34,Database Management Systems,CA1,15.00,20.00
+34,Database Management Systems,CA2,17.00,20.00
+34,Database Management Systems,Assignment,7.00,10.00
+34,Database Management Systems,Mid-Semester,42.00,50.00
+34,Formal Language and Automata Theory,CA1,15.50,20.00
+34,Formal Language and Automata Theory,CA2,16.50,20.00
+34,Formal Language and Automata Theory,Assignment,7.50,10.00
+34,Formal Language and Automata Theory,Mid-Semester,35.50,50.00
+35,Design and Analysis of Algorithms,CA1,16.00,20.00
+35,Design and Analysis of Algorithms,CA2,14.00,20.00
+35,Design and Analysis of Algorithms,Assignment,7.00,10.00
+35,Design and Analysis of Algorithms,Mid-Semester,33.00,50.00
+35,Operating Systems,CA1,14.50,20.00
+35,Operating Systems,CA2,13.50,20.00
+35,Operating Systems,Assignment,7.50,10.00
+35,Operating Systems,Mid-Semester,36.50,50.00
+35,Computer Organization and Architecture,CA1,13.50,20.00
+35,Computer Organization and Architecture,CA2,12.50,20.00
+35,Computer Organization and Architecture,Assignment,7.50,10.00
+35,Computer Organization and Architecture,Mid-Semester,39.00,50.00
+35,Discrete Mathematics,CA1,15.50,20.00
+35,Discrete Mathematics,CA2,13.00,20.00
+35,Discrete Mathematics,Assignment,7.50,10.00
+35,Discrete Mathematics,Mid-Semester,38.00,50.00
+35,Database Management Systems,CA1,14.50,20.00
+35,Database Management Systems,CA2,15.00,20.00
+35,Database Management Systems,Assignment,7.00,10.00
+35,Database Management Systems,Mid-Semester,36.50,50.00
+35,Formal Language and Automata Theory,CA1,16.00,20.00
+35,Formal Language and Automata Theory,CA2,14.00,20.00
+35,Formal Language and Automata Theory,Assignment,6.50,10.00
+35,Formal Language and Automata Theory,Mid-Semester,36.50,50.00
+36,Design and Analysis of Algorithms,CA1,15.00,20.00
+36,Design and Analysis of Algorithms,CA2,12.50,20.00
+36,Design and Analysis of Algorithms,Assignment,7.00,10.00
+36,Design and Analysis of Algorithms,Mid-Semester,39.00,50.00
+36,Operating Systems,CA1,15.00,20.00
+36,Operating Systems,CA2,15.50,20.00
+36,Operating Systems,Assignment,7.00,10.00
+36,Operating Systems,Mid-Semester,41.50,50.00
+36,Computer Organization and Architecture,CA1,18.50,20.00
+36,Computer Organization and Architecture,CA2,16.00,20.00
+36,Computer Organization and Architecture,Assignment,7.50,10.00
+36,Computer Organization and Architecture,Mid-Semester,36.00,50.00
+36,Discrete Mathematics,CA1,17.00,20.00
+36,Discrete Mathematics,CA2,16.00,20.00
+36,Discrete Mathematics,Assignment,7.50,10.00
+36,Discrete Mathematics,Mid-Semester,43.50,50.00
+36,Database Management Systems,CA1,17.00,20.00
+36,Database Management Systems,CA2,16.50,20.00
+36,Database Management Systems,Assignment,6.50,10.00
+36,Database Management Systems,Mid-Semester,39.50,50.00
+36,Formal Language and Automata Theory,CA1,16.00,20.00
+36,Formal Language and Automata Theory,CA2,13.50,20.00
+36,Formal Language and Automata Theory,Assignment,8.50,10.00
+36,Formal Language and Automata Theory,Mid-Semester,43.00,50.00
+37,Design and Analysis of Algorithms,CA1,20.00,20.00
+37,Design and Analysis of Algorithms,CA2,18.00,20.00
+37,Design and Analysis of Algorithms,Assignment,9.00,10.00
+37,Design and Analysis of Algorithms,Mid-Semester,50.00,50.00
+37,Operating Systems,CA1,19.50,20.00
+37,Operating Systems,CA2,20.00,20.00
+37,Operating Systems,Assignment,10.00,10.00
+37,Operating Systems,Mid-Semester,45.00,50.00
+37,Computer Organization and Architecture,CA1,18.50,20.00
+37,Computer Organization and Architecture,CA2,16.50,20.00
+37,Computer Organization and Architecture,Assignment,10.00,10.00
+37,Computer Organization and Architecture,Mid-Semester,50.00,50.00
+37,Discrete Mathematics,CA1,18.50,20.00
+37,Discrete Mathematics,CA2,18.50,20.00
+37,Discrete Mathematics,Assignment,10.00,10.00
+37,Discrete Mathematics,Mid-Semester,48.50,50.00
+37,Database Management Systems,CA1,16.00,20.00
+37,Database Management Systems,CA2,17.00,20.00
+37,Database Management Systems,Assignment,8.50,10.00
+37,Database Management Systems,Mid-Semester,50.00,50.00
+37,Formal Language and Automata Theory,CA1,17.50,20.00
+37,Formal Language and Automata Theory,CA2,20.00,20.00
+37,Formal Language and Automata Theory,Assignment,10.00,10.00
+37,Formal Language and Automata Theory,Mid-Semester,50.00,50.00
+38,Design and Analysis of Algorithms,CA1,17.00,20.00
+38,Design and Analysis of Algorithms,CA2,17.50,20.00
+38,Design and Analysis of Algorithms,Assignment,6.50,10.00
+38,Design and Analysis of Algorithms,Mid-Semester,36.50,50.00
+38,Operating Systems,CA1,14.00,20.00
+38,Operating Systems,CA2,15.00,20.00
+38,Operating Systems,Assignment,9.50,10.00
+38,Operating Systems,Mid-Semester,32.00,50.00
+38,Computer Organization and Architecture,CA1,16.50,20.00
+38,Computer Organization and Architecture,CA2,14.00,20.00
+38,Computer Organization and Architecture,Assignment,9.00,10.00
+38,Computer Organization and Architecture,Mid-Semester,44.00,50.00
+38,Discrete Mathematics,CA1,15.00,20.00
+38,Discrete Mathematics,CA2,18.50,20.00
+38,Discrete Mathematics,Assignment,8.00,10.00
+38,Discrete Mathematics,Mid-Semester,44.00,50.00
+38,Database Management Systems,CA1,16.00,20.00
+38,Database Management Systems,CA2,14.50,20.00
+38,Database Management Systems,Assignment,7.50,10.00
+38,Database Management Systems,Mid-Semester,38.00,50.00
+38,Formal Language and Automata Theory,CA1,16.50,20.00
+38,Formal Language and Automata Theory,CA2,15.50,20.00
+38,Formal Language and Automata Theory,Assignment,9.50,10.00
+38,Formal Language and Automata Theory,Mid-Semester,38.00,50.00
+39,Design and Analysis of Algorithms,CA1,16.50,20.00
+39,Design and Analysis of Algorithms,CA2,16.00,20.00
+39,Design and Analysis of Algorithms,Assignment,8.00,10.00
+39,Design and Analysis of Algorithms,Mid-Semester,37.50,50.00
+39,Operating Systems,CA1,16.00,20.00
+39,Operating Systems,CA2,19.00,20.00
+39,Operating Systems,Assignment,9.00,10.00
+39,Operating Systems,Mid-Semester,43.50,50.00
+39,Computer Organization and Architecture,CA1,17.00,20.00
+39,Computer Organization and Architecture,CA2,18.50,20.00
+39,Computer Organization and Architecture,Assignment,9.00,10.00
+39,Computer Organization and Architecture,Mid-Semester,44.50,50.00
+39,Discrete Mathematics,CA1,16.50,20.00
+39,Discrete Mathematics,CA2,17.00,20.00
+39,Discrete Mathematics,Assignment,8.00,10.00
+39,Discrete Mathematics,Mid-Semester,42.50,50.00
+39,Database Management Systems,CA1,16.50,20.00
+39,Database Management Systems,CA2,17.00,20.00
+39,Database Management Systems,Assignment,8.50,10.00
+39,Database Management Systems,Mid-Semester,43.00,50.00
+39,Formal Language and Automata Theory,CA1,17.00,20.00
+39,Formal Language and Automata Theory,CA2,17.00,20.00
+39,Formal Language and Automata Theory,Assignment,9.50,10.00
+39,Formal Language and Automata Theory,Mid-Semester,43.00,50.00
+40,Design and Analysis of Algorithms,CA1,12.00,20.00
+40,Design and Analysis of Algorithms,CA2,14.00,20.00
+40,Design and Analysis of Algorithms,Assignment,6.00,10.00
+40,Design and Analysis of Algorithms,Mid-Semester,30.00,50.00
+40,Operating Systems,CA1,14.00,20.00
+40,Operating Systems,CA2,11.50,20.00
+40,Operating Systems,Assignment,4.50,10.00
+40,Operating Systems,Mid-Semester,35.00,50.00
+40,Computer Organization and Architecture,CA1,15.50,20.00
+40,Computer Organization and Architecture,CA2,11.50,20.00
+40,Computer Organization and Architecture,Assignment,6.50,10.00
+40,Computer Organization and Architecture,Mid-Semester,37.00,50.00
+40,Discrete Mathematics,CA1,11.00,20.00
+40,Discrete Mathematics,CA2,12.50,20.00
+40,Discrete Mathematics,Assignment,6.00,10.00
+40,Discrete Mathematics,Mid-Semester,34.00,50.00
+40,Database Management Systems,CA1,11.50,20.00
+40,Database Management Systems,CA2,15.50,20.00
+40,Database Management Systems,Assignment,7.00,10.00
+40,Database Management Systems,Mid-Semester,37.00,50.00
+40,Formal Language and Automata Theory,CA1,13.00,20.00
+40,Formal Language and Automata Theory,CA2,10.50,20.00
+40,Formal Language and Automata Theory,Assignment,6.50,10.00
+40,Formal Language and Automata Theory,Mid-Semester,29.50,50.00
+41,Design and Analysis of Algorithms,CA1,15.00,20.00
+41,Design and Analysis of Algorithms,CA2,14.00,20.00
+41,Design and Analysis of Algorithms,Assignment,7.50,10.00
+41,Design and Analysis of Algorithms,Mid-Semester,37.00,50.00
+41,Operating Systems,CA1,17.00,20.00
+41,Operating Systems,CA2,17.00,20.00
+41,Operating Systems,Assignment,7.00,10.00
+41,Operating Systems,Mid-Semester,39.00,50.00
+41,Computer Organization and Architecture,CA1,17.00,20.00
+41,Computer Organization and Architecture,CA2,16.00,20.00
+41,Computer Organization and Architecture,Assignment,7.00,10.00
+41,Computer Organization and Architecture,Mid-Semester,37.50,50.00
+41,Discrete Mathematics,CA1,15.00,20.00
+41,Discrete Mathematics,CA2,17.00,20.00
+41,Discrete Mathematics,Assignment,8.00,10.00
+41,Discrete Mathematics,Mid-Semester,40.00,50.00
+41,Database Management Systems,CA1,18.50,20.00
+41,Database Management Systems,CA2,13.50,20.00
+41,Database Management Systems,Assignment,7.00,10.00
+41,Database Management Systems,Mid-Semester,32.00,50.00
+41,Formal Language and Automata Theory,CA1,13.00,20.00
+41,Formal Language and Automata Theory,CA2,16.50,20.00
+41,Formal Language and Automata Theory,Assignment,8.00,10.00
+41,Formal Language and Automata Theory,Mid-Semester,43.50,50.00
+42,Design and Analysis of Algorithms,CA1,12.00,20.00
+42,Design and Analysis of Algorithms,CA2,13.50,20.00
+42,Design and Analysis of Algorithms,Assignment,8.50,10.00
+42,Design and Analysis of Algorithms,Mid-Semester,40.50,50.00
+42,Operating Systems,CA1,16.00,20.00
+42,Operating Systems,CA2,16.00,20.00
+42,Operating Systems,Assignment,7.50,10.00
+42,Operating Systems,Mid-Semester,37.50,50.00
+42,Computer Organization and Architecture,CA1,14.50,20.00
+42,Computer Organization and Architecture,CA2,15.50,20.00
+42,Computer Organization and Architecture,Assignment,7.00,10.00
+42,Computer Organization and Architecture,Mid-Semester,37.00,50.00
+42,Discrete Mathematics,CA1,17.00,20.00
+42,Discrete Mathematics,CA2,13.50,20.00
+42,Discrete Mathematics,Assignment,7.00,10.00
+42,Discrete Mathematics,Mid-Semester,39.00,50.00
+42,Database Management Systems,CA1,15.50,20.00
+42,Database Management Systems,CA2,15.50,20.00
+42,Database Management Systems,Assignment,9.50,10.00
+42,Database Management Systems,Mid-Semester,40.50,50.00
+42,Formal Language and Automata Theory,CA1,14.00,20.00
+42,Formal Language and Automata Theory,CA2,16.50,20.00
+42,Formal Language and Automata Theory,Assignment,9.00,10.00
+42,Formal Language and Automata Theory,Mid-Semester,33.00,50.00
+43,Design and Analysis of Algorithms,CA1,14.50,20.00
+43,Design and Analysis of Algorithms,CA2,15.50,20.00
+43,Design and Analysis of Algorithms,Assignment,7.00,10.00
+43,Design and Analysis of Algorithms,Mid-Semester,46.00,50.00
+43,Operating Systems,CA1,16.00,20.00
+43,Operating Systems,CA2,14.50,20.00
+43,Operating Systems,Assignment,8.00,10.00
+43,Operating Systems,Mid-Semester,35.00,50.00
+43,Computer Organization and Architecture,CA1,14.50,20.00
+43,Computer Organization and Architecture,CA2,15.50,20.00
+43,Computer Organization and Architecture,Assignment,9.50,10.00
+43,Computer Organization and Architecture,Mid-Semester,31.00,50.00
+43,Discrete Mathematics,CA1,16.00,20.00
+43,Discrete Mathematics,CA2,17.50,20.00
+43,Discrete Mathematics,Assignment,8.50,10.00
+43,Discrete Mathematics,Mid-Semester,45.50,50.00
+43,Database Management Systems,CA1,16.00,20.00
+43,Database Management Systems,CA2,15.50,20.00
+43,Database Management Systems,Assignment,7.50,10.00
+43,Database Management Systems,Mid-Semester,35.50,50.00
+43,Formal Language and Automata Theory,CA1,17.50,20.00
+43,Formal Language and Automata Theory,CA2,13.50,20.00
+43,Formal Language and Automata Theory,Assignment,7.50,10.00
+43,Formal Language and Automata Theory,Mid-Semester,36.50,50.00
+44,Design and Analysis of Algorithms,CA1,15.50,20.00
+44,Design and Analysis of Algorithms,CA2,13.50,20.00
+44,Design and Analysis of Algorithms,Assignment,8.00,10.00
+44,Design and Analysis of Algorithms,Mid-Semester,41.50,50.00
+44,Operating Systems,CA1,17.00,20.00
+44,Operating Systems,CA2,18.00,20.00
+44,Operating Systems,Assignment,8.00,10.00
+44,Operating Systems,Mid-Semester,39.50,50.00
+44,Computer Organization and Architecture,CA1,17.50,20.00
+44,Computer Organization and Architecture,CA2,18.00,20.00
+44,Computer Organization and Architecture,Assignment,8.00,10.00
+44,Computer Organization and Architecture,Mid-Semester,37.00,50.00
+44,Discrete Mathematics,CA1,15.50,20.00
+44,Discrete Mathematics,CA2,18.50,20.00
+44,Discrete Mathematics,Assignment,9.00,10.00
+44,Discrete Mathematics,Mid-Semester,39.00,50.00
+44,Database Management Systems,CA1,17.00,20.00
+44,Database Management Systems,CA2,18.00,20.00
+44,Database Management Systems,Assignment,9.50,10.00
+44,Database Management Systems,Mid-Semester,40.00,50.00
+44,Formal Language and Automata Theory,CA1,16.00,20.00
+44,Formal Language and Automata Theory,CA2,18.00,20.00
+44,Formal Language and Automata Theory,Assignment,10.00,10.00
+44,Formal Language and Automata Theory,Mid-Semester,46.00,50.00
+45,Design and Analysis of Algorithms,CA1,14.00,20.00
+45,Design and Analysis of Algorithms,CA2,16.00,20.00
+45,Design and Analysis of Algorithms,Assignment,7.50,10.00
+45,Design and Analysis of Algorithms,Mid-Semester,38.50,50.00
+45,Operating Systems,CA1,14.50,20.00
+45,Operating Systems,CA2,15.00,20.00
+45,Operating Systems,Assignment,8.00,10.00
+45,Operating Systems,Mid-Semester,45.00,50.00
+45,Computer Organization and Architecture,CA1,16.00,20.00
+45,Computer Organization and Architecture,CA2,16.00,20.00
+45,Computer Organization and Architecture,Assignment,7.50,10.00
+45,Computer Organization and Architecture,Mid-Semester,35.50,50.00
+45,Discrete Mathematics,CA1,14.50,20.00
+45,Discrete Mathematics,CA2,16.50,20.00
+45,Discrete Mathematics,Assignment,8.00,10.00
+45,Discrete Mathematics,Mid-Semester,44.00,50.00
+45,Database Management Systems,CA1,15.50,20.00
+45,Database Management Systems,CA2,15.50,20.00
+45,Database Management Systems,Assignment,6.50,10.00
+45,Database Management Systems,Mid-Semester,39.50,50.00
+45,Formal Language and Automata Theory,CA1,12.50,20.00
+45,Formal Language and Automata Theory,CA2,17.00,20.00
+45,Formal Language and Automata Theory,Assignment,7.00,10.00
+45,Formal Language and Automata Theory,Mid-Semester,37.50,50.00
+46,Design and Analysis of Algorithms,CA1,11.00,20.00
+46,Design and Analysis of Algorithms,CA2,12.50,20.00
+46,Design and Analysis of Algorithms,Assignment,6.00,10.00
+46,Design and Analysis of Algorithms,Mid-Semester,37.00,50.00
+46,Operating Systems,CA1,13.50,20.00
+46,Operating Systems,CA2,11.50,20.00
+46,Operating Systems,Assignment,5.50,10.00
+46,Operating Systems,Mid-Semester,33.00,50.00
+46,Computer Organization and Architecture,CA1,12.00,20.00
+46,Computer Organization and Architecture,CA2,11.50,20.00
+46,Computer Organization and Architecture,Assignment,7.00,10.00
+46,Computer Organization and Architecture,Mid-Semester,31.50,50.00
+46,Discrete Mathematics,CA1,13.50,20.00
+46,Discrete Mathematics,CA2,12.50,20.00
+46,Discrete Mathematics,Assignment,6.50,10.00
+46,Discrete Mathematics,Mid-Semester,32.00,50.00
+46,Database Management Systems,CA1,11.00,20.00
+46,Database Management Systems,CA2,14.00,20.00
+46,Database Management Systems,Assignment,7.00,10.00
+46,Database Management Systems,Mid-Semester,27.00,50.00
+46,Formal Language and Automata Theory,CA1,13.00,20.00
+46,Formal Language and Automata Theory,CA2,14.50,20.00
+46,Formal Language and Automata Theory,Assignment,6.50,10.00
+46,Formal Language and Automata Theory,Mid-Semester,36.50,50.00
+47,Design and Analysis of Algorithms,CA1,15.00,20.00
+47,Design and Analysis of Algorithms,CA2,15.50,20.00
+47,Design and Analysis of Algorithms,Assignment,6.50,10.00
+47,Design and Analysis of Algorithms,Mid-Semester,35.00,50.00
+47,Operating Systems,CA1,13.00,20.00
+47,Operating Systems,CA2,14.00,20.00
+47,Operating Systems,Assignment,8.00,10.00
+47,Operating Systems,Mid-Semester,40.50,50.00
+47,Computer Organization and Architecture,CA1,17.00,20.00
+47,Computer Organization and Architecture,CA2,15.50,20.00
+47,Computer Organization and Architecture,Assignment,7.00,10.00
+47,Computer Organization and Architecture,Mid-Semester,39.50,50.00
+47,Discrete Mathematics,CA1,15.00,20.00
+47,Discrete Mathematics,CA2,17.50,20.00
+47,Discrete Mathematics,Assignment,9.00,10.00
+47,Discrete Mathematics,Mid-Semester,41.50,50.00
+47,Database Management Systems,CA1,13.50,20.00
+47,Database Management Systems,CA2,14.00,20.00
+47,Database Management Systems,Assignment,7.50,10.00
+47,Database Management Systems,Mid-Semester,34.50,50.00
+47,Formal Language and Automata Theory,CA1,16.00,20.00
+47,Formal Language and Automata Theory,CA2,16.00,20.00
+47,Formal Language and Automata Theory,Assignment,8.00,10.00
+47,Formal Language and Automata Theory,Mid-Semester,38.50,50.00
+48,Design and Analysis of Algorithms,CA1,13.50,20.00
+48,Design and Analysis of Algorithms,CA2,13.50,20.00
+48,Design and Analysis of Algorithms,Assignment,7.50,10.00
+48,Design and Analysis of Algorithms,Mid-Semester,41.50,50.00
+48,Operating Systems,CA1,17.50,20.00
+48,Operating Systems,CA2,17.00,20.00
+48,Operating Systems,Assignment,8.00,10.00
+48,Operating Systems,Mid-Semester,41.00,50.00
+48,Computer Organization and Architecture,CA1,16.00,20.00
+48,Computer Organization and Architecture,CA2,16.50,20.00
+48,Computer Organization and Architecture,Assignment,8.00,10.00
+48,Computer Organization and Architecture,Mid-Semester,32.00,50.00
+48,Discrete Mathematics,CA1,16.50,20.00
+48,Discrete Mathematics,CA2,16.00,20.00
+48,Discrete Mathematics,Assignment,7.50,10.00
+48,Discrete Mathematics,Mid-Semester,40.50,50.00
+48,Database Management Systems,CA1,16.00,20.00
+48,Database Management Systems,CA2,15.50,20.00
+48,Database Management Systems,Assignment,6.50,10.00
+48,Database Management Systems,Mid-Semester,39.00,50.00
+48,Formal Language and Automata Theory,CA1,16.00,20.00
+48,Formal Language and Automata Theory,CA2,15.50,20.00
+48,Formal Language and Automata Theory,Assignment,6.50,10.00
+48,Formal Language and Automata Theory,Mid-Semester,40.00,50.00
+49,Design and Analysis of Algorithms,CA1,19.00,20.00
+49,Design and Analysis of Algorithms,CA2,18.00,20.00
+49,Design and Analysis of Algorithms,Assignment,9.50,10.00
+49,Design and Analysis of Algorithms,Mid-Semester,43.50,50.00
+49,Operating Systems,CA1,17.00,20.00
+49,Operating Systems,CA2,18.50,20.00
+49,Operating Systems,Assignment,8.50,10.00
+49,Operating Systems,Mid-Semester,45.00,50.00
+49,Computer Organization and Architecture,CA1,20.00,20.00
+49,Computer Organization and Architecture,CA2,19.00,20.00
+49,Computer Organization and Architecture,Assignment,9.00,10.00
+49,Computer Organization and Architecture,Mid-Semester,39.00,50.00
+49,Discrete Mathematics,CA1,18.00,20.00
+49,Discrete Mathematics,CA2,19.00,20.00
+49,Discrete Mathematics,Assignment,8.50,10.00
+49,Discrete Mathematics,Mid-Semester,44.00,50.00
+49,Database Management Systems,CA1,14.50,20.00
+49,Database Management Systems,CA2,18.50,20.00
+49,Database Management Systems,Assignment,8.50,10.00
+49,Database Management Systems,Mid-Semester,47.00,50.00
+49,Formal Language and Automata Theory,CA1,19.50,20.00
+49,Formal Language and Automata Theory,CA2,17.50,20.00
+49,Formal Language and Automata Theory,Assignment,9.50,10.00
+49,Formal Language and Automata Theory,Mid-Semester,45.00,50.00
+50,Design and Analysis of Algorithms,CA1,15.00,20.00
+50,Design and Analysis of Algorithms,CA2,15.00,20.00
+50,Design and Analysis of Algorithms,Assignment,7.00,10.00
+50,Design and Analysis of Algorithms,Mid-Semester,42.50,50.00
+50,Operating Systems,CA1,15.50,20.00
+50,Operating Systems,CA2,13.00,20.00
+50,Operating Systems,Assignment,8.00,10.00
+50,Operating Systems,Mid-Semester,33.50,50.00
+50,Computer Organization and Architecture,CA1,12.50,20.00
+50,Computer Organization and Architecture,CA2,16.00,20.00
+50,Computer Organization and Architecture,Assignment,6.50,10.00
+50,Computer Organization and Architecture,Mid-Semester,40.50,50.00
+50,Discrete Mathematics,CA1,14.50,20.00
+50,Discrete Mathematics,CA2,15.50,20.00
+50,Discrete Mathematics,Assignment,7.50,10.00
+50,Discrete Mathematics,Mid-Semester,39.50,50.00
+50,Database Management Systems,CA1,15.00,20.00
+50,Database Management Systems,CA2,15.50,20.00
+50,Database Management Systems,Assignment,7.50,10.00
+50,Database Management Systems,Mid-Semester,40.00,50.00
+50,Formal Language and Automata Theory,CA1,14.50,20.00
+50,Formal Language and Automata Theory,CA2,16.50,20.00
+50,Formal Language and Automata Theory,Assignment,8.50,10.00
+50,Formal Language and Automata Theory,Mid-Semester,38.00,50.00
+51,Design and Analysis of Algorithms,CA1,15.50,20.00
+51,Design and Analysis of Algorithms,CA2,14.00,20.00
+51,Design and Analysis of Algorithms,Assignment,7.50,10.00
+51,Design and Analysis of Algorithms,Mid-Semester,38.50,50.00
+51,Operating Systems,CA1,14.50,20.00
+51,Operating Systems,CA2,13.50,20.00
+51,Operating Systems,Assignment,7.50,10.00
+51,Operating Systems,Mid-Semester,38.00,50.00
+51,Computer Organization and Architecture,CA1,16.00,20.00
+51,Computer Organization and Architecture,CA2,16.50,20.00
+51,Computer Organization and Architecture,Assignment,6.50,10.00
+51,Computer Organization and Architecture,Mid-Semester,44.00,50.00
+51,Discrete Mathematics,CA1,15.00,20.00
+51,Discrete Mathematics,CA2,14.00,20.00
+51,Discrete Mathematics,Assignment,7.50,10.00
+51,Discrete Mathematics,Mid-Semester,39.50,50.00
+51,Database Management Systems,CA1,16.00,20.00
+51,Database Management Systems,CA2,14.50,20.00
+51,Database Management Systems,Assignment,7.50,10.00
+51,Database Management Systems,Mid-Semester,31.50,50.00
+51,Formal Language and Automata Theory,CA1,15.50,20.00
+51,Formal Language and Automata Theory,CA2,15.00,20.00
+51,Formal Language and Automata Theory,Assignment,7.00,10.00
+51,Formal Language and Automata Theory,Mid-Semester,41.00,50.00
+52,Design and Analysis of Algorithms,CA1,18.00,20.00
+52,Design and Analysis of Algorithms,CA2,17.00,20.00
+52,Design and Analysis of Algorithms,Assignment,7.50,10.00
+52,Design and Analysis of Algorithms,Mid-Semester,44.50,50.00
+52,Operating Systems,CA1,15.00,20.00
+52,Operating Systems,CA2,15.50,20.00
+52,Operating Systems,Assignment,7.50,10.00
+52,Operating Systems,Mid-Semester,41.00,50.00
+52,Computer Organization and Architecture,CA1,17.50,20.00
+52,Computer Organization and Architecture,CA2,16.50,20.00
+52,Computer Organization and Architecture,Assignment,8.00,10.00
+52,Computer Organization and Architecture,Mid-Semester,40.50,50.00
+52,Discrete Mathematics,CA1,16.00,20.00
+52,Discrete Mathematics,CA2,18.00,20.00
+52,Discrete Mathematics,Assignment,8.00,10.00
+52,Discrete Mathematics,Mid-Semester,40.50,50.00
+52,Database Management Systems,CA1,16.00,20.00
+52,Database Management Systems,CA2,15.50,20.00
+52,Database Management Systems,Assignment,8.00,10.00
+52,Database Management Systems,Mid-Semester,36.00,50.00
+52,Formal Language and Automata Theory,CA1,17.00,20.00
+52,Formal Language and Automata Theory,CA2,17.00,20.00
+52,Formal Language and Automata Theory,Assignment,8.00,10.00
+52,Formal Language and Automata Theory,Mid-Semester,46.50,50.00
+53,Design and Analysis of Algorithms,CA1,15.50,20.00
+53,Design and Analysis of Algorithms,CA2,17.00,20.00
+53,Design and Analysis of Algorithms,Assignment,8.50,10.00
+53,Design and Analysis of Algorithms,Mid-Semester,39.50,50.00
+53,Operating Systems,CA1,15.00,20.00
+53,Operating Systems,CA2,16.50,20.00
+53,Operating Systems,Assignment,8.00,10.00
+53,Operating Systems,Mid-Semester,39.50,50.00
+53,Computer Organization and Architecture,CA1,16.50,20.00
+53,Computer Organization and Architecture,CA2,15.00,20.00
+53,Computer Organization and Architecture,Assignment,6.00,10.00
+53,Computer Organization and Architecture,Mid-Semester,34.00,50.00
+53,Discrete Mathematics,CA1,17.00,20.00
+53,Discrete Mathematics,CA2,15.50,20.00
+53,Discrete Mathematics,Assignment,7.00,10.00
+53,Discrete Mathematics,Mid-Semester,32.50,50.00
+53,Database Management Systems,CA1,15.50,20.00
+53,Database Management Systems,CA2,17.50,20.00
+53,Database Management Systems,Assignment,7.00,10.00
+53,Database Management Systems,Mid-Semester,30.50,50.00
+53,Formal Language and Automata Theory,CA1,16.00,20.00
+53,Formal Language and Automata Theory,CA2,14.50,20.00
+53,Formal Language and Automata Theory,Assignment,7.50,10.00
+53,Formal Language and Automata Theory,Mid-Semester,37.00,50.00
+54,Design and Analysis of Algorithms,CA1,14.00,20.00
+54,Design and Analysis of Algorithms,CA2,16.00,20.00
+54,Design and Analysis of Algorithms,Assignment,8.50,10.00
+54,Design and Analysis of Algorithms,Mid-Semester,40.00,50.00
+54,Operating Systems,CA1,13.50,20.00
+54,Operating Systems,CA2,15.50,20.00
+54,Operating Systems,Assignment,7.00,10.00
+54,Operating Systems,Mid-Semester,37.50,50.00
+54,Computer Organization and Architecture,CA1,13.00,20.00
+54,Computer Organization and Architecture,CA2,15.50,20.00
+54,Computer Organization and Architecture,Assignment,7.50,10.00
+54,Computer Organization and Architecture,Mid-Semester,40.50,50.00
+54,Discrete Mathematics,CA1,15.00,20.00
+54,Discrete Mathematics,CA2,15.50,20.00
+54,Discrete Mathematics,Assignment,7.00,10.00
+54,Discrete Mathematics,Mid-Semester,40.00,50.00
+54,Database Management Systems,CA1,16.00,20.00
+54,Database Management Systems,CA2,16.50,20.00
+54,Database Management Systems,Assignment,7.00,10.00
+54,Database Management Systems,Mid-Semester,33.00,50.00
+54,Formal Language and Automata Theory,CA1,14.00,20.00
+54,Formal Language and Automata Theory,CA2,14.00,20.00
+54,Formal Language and Automata Theory,Assignment,6.50,10.00
+54,Formal Language and Automata Theory,Mid-Semester,38.00,50.00
+55,Design and Analysis of Algorithms,CA1,18.00,20.00
+55,Design and Analysis of Algorithms,CA2,17.00,20.00
+55,Design and Analysis of Algorithms,Assignment,9.00,10.00
+55,Design and Analysis of Algorithms,Mid-Semester,42.50,50.00
+55,Operating Systems,CA1,15.50,20.00
+55,Operating Systems,CA2,16.00,20.00
+55,Operating Systems,Assignment,8.50,10.00
+55,Operating Systems,Mid-Semester,45.00,50.00
+55,Computer Organization and Architecture,CA1,18.00,20.00
+55,Computer Organization and Architecture,CA2,17.00,20.00
+55,Computer Organization and Architecture,Assignment,9.00,10.00
+55,Computer Organization and Architecture,Mid-Semester,39.00,50.00
+55,Discrete Mathematics,CA1,17.00,20.00
+55,Discrete Mathematics,CA2,19.00,20.00
+55,Discrete Mathematics,Assignment,9.00,10.00
+55,Discrete Mathematics,Mid-Semester,46.00,50.00
+55,Database Management Systems,CA1,14.50,20.00
+55,Database Management Systems,CA2,14.50,20.00
+55,Database Management Systems,Assignment,8.00,10.00
+55,Database Management Systems,Mid-Semester,45.50,50.00
+55,Formal Language and Automata Theory,CA1,19.00,20.00
+55,Formal Language and Automata Theory,CA2,16.00,20.00
+55,Formal Language and Automata Theory,Assignment,7.50,10.00
+55,Formal Language and Automata Theory,Mid-Semester,38.50,50.00
+56,Design and Analysis of Algorithms,CA1,15.00,20.00
+56,Design and Analysis of Algorithms,CA2,17.00,20.00
+56,Design and Analysis of Algorithms,Assignment,8.00,10.00
+56,Design and Analysis of Algorithms,Mid-Semester,47.50,50.00
+56,Operating Systems,CA1,17.00,20.00
+56,Operating Systems,CA2,15.00,20.00
+56,Operating Systems,Assignment,8.00,10.00
+56,Operating Systems,Mid-Semester,39.50,50.00
+56,Computer Organization and Architecture,CA1,17.50,20.00
+56,Computer Organization and Architecture,CA2,17.50,20.00
+56,Computer Organization and Architecture,Assignment,8.00,10.00
+56,Computer Organization and Architecture,Mid-Semester,44.00,50.00
+56,Discrete Mathematics,CA1,17.00,20.00
+56,Discrete Mathematics,CA2,16.00,20.00
+56,Discrete Mathematics,Assignment,8.00,10.00
+56,Discrete Mathematics,Mid-Semester,42.50,50.00
+56,Database Management Systems,CA1,15.50,20.00
+56,Database Management Systems,CA2,15.00,20.00
+56,Database Management Systems,Assignment,9.00,10.00
+56,Database Management Systems,Mid-Semester,40.00,50.00
+56,Formal Language and Automata Theory,CA1,15.50,20.00
+56,Formal Language and Automata Theory,CA2,17.00,20.00
+56,Formal Language and Automata Theory,Assignment,7.00,10.00
+56,Formal Language and Automata Theory,Mid-Semester,41.00,50.00
+57,Design and Analysis of Algorithms,CA1,14.00,20.00
+57,Design and Analysis of Algorithms,CA2,15.50,20.00
+57,Design and Analysis of Algorithms,Assignment,6.50,10.00
+57,Design and Analysis of Algorithms,Mid-Semester,37.00,50.00
+57,Operating Systems,CA1,17.00,20.00
+57,Operating Systems,CA2,15.50,20.00
+57,Operating Systems,Assignment,7.00,10.00
+57,Operating Systems,Mid-Semester,45.50,50.00
+57,Computer Organization and Architecture,CA1,16.00,20.00
+57,Computer Organization and Architecture,CA2,19.00,20.00
+57,Computer Organization and Architecture,Assignment,8.00,10.00
+57,Computer Organization and Architecture,Mid-Semester,37.00,50.00
+57,Discrete Mathematics,CA1,18.00,20.00
+57,Discrete Mathematics,CA2,15.00,20.00
+57,Discrete Mathematics,Assignment,8.50,10.00
+57,Discrete Mathematics,Mid-Semester,43.00,50.00
+57,Database Management Systems,CA1,14.50,20.00
+57,Database Management Systems,CA2,16.00,20.00
+57,Database Management Systems,Assignment,7.50,10.00
+57,Database Management Systems,Mid-Semester,42.50,50.00
+57,Formal Language and Automata Theory,CA1,16.50,20.00
+57,Formal Language and Automata Theory,CA2,14.50,20.00
+57,Formal Language and Automata Theory,Assignment,8.00,10.00
+57,Formal Language and Automata Theory,Mid-Semester,43.50,50.00
+58,Design and Analysis of Algorithms,CA1,15.50,20.00
+58,Design and Analysis of Algorithms,CA2,16.50,20.00
+58,Design and Analysis of Algorithms,Assignment,7.50,10.00
+58,Design and Analysis of Algorithms,Mid-Semester,39.50,50.00
+58,Operating Systems,CA1,17.00,20.00
+58,Operating Systems,CA2,17.00,20.00
+58,Operating Systems,Assignment,9.00,10.00
+58,Operating Systems,Mid-Semester,45.00,50.00
+58,Computer Organization and Architecture,CA1,17.00,20.00
+58,Computer Organization and Architecture,CA2,17.00,20.00
+58,Computer Organization and Architecture,Assignment,8.00,10.00
+58,Computer Organization and Architecture,Mid-Semester,36.00,50.00
+58,Discrete Mathematics,CA1,17.00,20.00
+58,Discrete Mathematics,CA2,18.00,20.00
+58,Discrete Mathematics,Assignment,8.00,10.00
+58,Discrete Mathematics,Mid-Semester,38.50,50.00
+58,Database Management Systems,CA1,16.00,20.00
+58,Database Management Systems,CA2,17.50,20.00
+58,Database Management Systems,Assignment,8.00,10.00
+58,Database Management Systems,Mid-Semester,36.50,50.00
+58,Formal Language and Automata Theory,CA1,16.00,20.00
+58,Formal Language and Automata Theory,CA2,15.50,20.00
+58,Formal Language and Automata Theory,Assignment,8.00,10.00
+58,Formal Language and Automata Theory,Mid-Semester,38.00,50.00
+59,Design and Analysis of Algorithms,CA1,15.00,20.00
+59,Design and Analysis of Algorithms,CA2,18.50,20.00
+59,Design and Analysis of Algorithms,Assignment,9.00,10.00
+59,Design and Analysis of Algorithms,Mid-Semester,35.50,50.00
+59,Operating Systems,CA1,15.00,20.00
+59,Operating Systems,CA2,15.50,20.00
+59,Operating Systems,Assignment,8.00,10.00
+59,Operating Systems,Mid-Semester,36.00,50.00
+59,Computer Organization and Architecture,CA1,17.00,20.00
+59,Computer Organization and Architecture,CA2,13.50,20.00
+59,Computer Organization and Architecture,Assignment,8.50,10.00
+59,Computer Organization and Architecture,Mid-Semester,42.00,50.00
+59,Discrete Mathematics,CA1,15.50,20.00
+59,Discrete Mathematics,CA2,15.00,20.00
+59,Discrete Mathematics,Assignment,8.00,10.00
+59,Discrete Mathematics,Mid-Semester,40.00,50.00
+59,Database Management Systems,CA1,13.50,20.00
+59,Database Management Systems,CA2,14.50,20.00
+59,Database Management Systems,Assignment,8.50,10.00
+59,Database Management Systems,Mid-Semester,40.50,50.00
+59,Formal Language and Automata Theory,CA1,16.00,20.00
+59,Formal Language and Automata Theory,CA2,15.00,20.00
+59,Formal Language and Automata Theory,Assignment,7.50,10.00
+59,Formal Language and Automata Theory,Mid-Semester,38.50,50.00
+60,Design and Analysis of Algorithms,CA1,17.50,20.00
+60,Design and Analysis of Algorithms,CA2,12.00,20.00
+60,Design and Analysis of Algorithms,Assignment,8.00,10.00
+60,Design and Analysis of Algorithms,Mid-Semester,36.00,50.00
+60,Operating Systems,CA1,13.50,20.00
+60,Operating Systems,CA2,13.50,20.00
+60,Operating Systems,Assignment,6.50,10.00
+60,Operating Systems,Mid-Semester,38.00,50.00
+60,Computer Organization and Architecture,CA1,14.00,20.00
+60,Computer Organization and Architecture,CA2,13.50,20.00
+60,Computer Organization and Architecture,Assignment,6.50,10.00
+60,Computer Organization and Architecture,Mid-Semester,34.00,50.00
+60,Discrete Mathematics,CA1,12.00,20.00
+60,Discrete Mathematics,CA2,13.50,20.00
+60,Discrete Mathematics,Assignment,6.50,10.00
+60,Discrete Mathematics,Mid-Semester,36.50,50.00
+60,Database Management Systems,CA1,14.00,20.00
+60,Database Management Systems,CA2,10.50,20.00
+60,Database Management Systems,Assignment,6.50,10.00
+60,Database Management Systems,Mid-Semester,36.50,50.00
+60,Formal Language and Automata Theory,CA1,12.00,20.00
+60,Formal Language and Automata Theory,CA2,12.00,20.00
+60,Formal Language and Automata Theory,Assignment,7.50,10.00
+60,Formal Language and Automata Theory,Mid-Semester,34.00,50.00

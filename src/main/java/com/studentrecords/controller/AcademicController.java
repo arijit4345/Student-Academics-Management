@@ -1,11 +1,13 @@
-
 package com.studentrecords.controller;
 
-import com.studentrecords.dao.*;
-import com.studentrecords.model.*;
-import com.studentrecords.view.*;
+import com.studentrecords.model.AttendanceData;
+import com.studentrecords.model.MarkData;
+import com.studentrecords.model.StudentData;
+import com.studentrecords.model.Mark;
+import com.studentrecords.model.Student;
+import com.studentrecords.view.AcademicPanel;
 
-import javax.swing.*;
+import javax.swing.JOptionPane;
 import javax.swing.event.DocumentEvent;
 import javax.swing.event.DocumentListener;
 import javax.swing.table.DefaultTableModel;
@@ -13,144 +15,106 @@ import java.awt.Color;
 
 public class AcademicController {
 
-    private final StudentDAO students;
-    private final AttendanceDAO attendance;
-    private final MarkDAO marks;
+    private final StudentData students;
+    private final AttendanceData attendance;
+    private final MarkData marks;
     private final AcademicPanel view;
 
-    public AcademicController(StudentDAO s, AttendanceDAO a,
-            MarkDAO m, AcademicPanel v) {
+    public AcademicController(StudentData students, AttendanceData attendance,
+                              MarkData marks, AcademicPanel view) {
+        this.students = students;
+        this.attendance = attendance;
+        this.marks = marks;
+        this.view = view;
 
-        students = s;
-        attendance = a;
-        marks = m;
-        view = v;
-
-        view.refresh.addActionListener(e -> loadStudents());
-
-        view.student.addActionListener(e -> {
+        view.refresh.addActionListener(event -> loadStudents());
+        view.student.addActionListener(event -> {
             clearAttendanceInputs();
             loadRecords();
         });
+        view.saveAttendance.addActionListener(event -> saveAttendance());
+        view.saveMark.addActionListener(event -> saveMark());
 
-        view.saveAttendance.addActionListener(e -> saveAttendance());
-        view.saveMark.addActionListener(e -> saveMark());
-
-        // Calculate attendance automatically while typing
-        DocumentListener attendanceListener = new DocumentListener() {
-
+        DocumentListener previewListener = new DocumentListener() {
             @Override
-            public void insertUpdate(DocumentEvent e) {
+            public void insertUpdate(DocumentEvent event) {
                 updatePreview();
             }
 
             @Override
-            public void removeUpdate(DocumentEvent e) {
+            public void removeUpdate(DocumentEvent event) {
                 updatePreview();
             }
 
             @Override
-            public void changedUpdate(DocumentEvent e) {
+            public void changedUpdate(DocumentEvent event) {
                 updatePreview();
             }
         };
-
-        view.totalClasses.getDocument().addDocumentListener(attendanceListener);
-        view.classesAttended.getDocument().addDocumentListener(attendanceListener);
+        view.totalClasses.getDocument().addDocumentListener(previewListener);
+        view.classesAttended.getDocument().addDocumentListener(previewListener);
 
         loadStudents();
     }
 
-    // Load registered students
     public void loadStudents() {
-
         try {
             view.student.removeAllItems();
-
-            for (Student s : students.findAll()) {
-
-                view.student.addItem(
-                        new AcademicPanel.StudentChoice(
-                                s.getId(),
-                                s.getRollNumber() + " - " + s.getName()));
+            for (Student student : students.findAll()) {
+                view.student.addItem(new AcademicPanel.StudentChoice(
+                        student.getId(),
+                        student.getRollNumber() + " - " + student.getName()));
             }
-
             loadRecords();
-
-        } catch (Exception e) {
-            error(e);
+        } catch (Exception error) {
+            showError(error);
         }
     }
 
-    // Get selected student ID
-    private int sid() {
-
-        AcademicPanel.StudentChoice x = (AcademicPanel.StudentChoice) view.student.getSelectedItem();
-
-        if (x == null) {
+    private int selectedStudentId() {
+        AcademicPanel.StudentChoice choice =
+                (AcademicPanel.StudentChoice) view.student.getSelectedItem();
+        if (choice == null) {
             throw new IllegalArgumentException("Register a student first.");
         }
-
-        return x.id;
+        return choice.id;
     }
 
-    // Save subject-wise attendance
     private void saveAttendance() {
-
         try {
-
-            String sub = view.attendanceSubject.getText().trim();
-
-            if (sub.isEmpty()) {
-                throw new IllegalArgumentException(
-                        "Enter the attendance subject.");
+            String subject = view.attendanceSubject.getText().trim();
+            if (subject.isEmpty()) {
+                throw new IllegalArgumentException("Enter the attendance subject.");
             }
 
-            int total = Integer.parseInt(
-                    view.totalClasses.getText().trim());
-
-            int attended = Integer.parseInt(
-                    view.classesAttended.getText().trim());
-
+            int total = Integer.parseInt(view.totalClasses.getText().trim());
+            int attended = Integer.parseInt(view.classesAttended.getText().trim());
             if (total <= 0) {
                 throw new IllegalArgumentException(
                         "Total classes held must be greater than zero.");
             }
-
             if (attended < 0 || attended > total) {
                 throw new IllegalArgumentException(
                         "Classes attended must be between 0 and total classes.");
             }
 
-            attendance.save(sid(), sub, total, attended);
-
+            attendance.save(selectedStudentId(), subject, total, attended);
             loadRecords();
             updatePreview();
-
-            JOptionPane.showMessageDialog(
-                    view,
-                    "Attendance saved successfully for " + sub + ".");
-
-        } catch (NumberFormatException e) {
-
-            error(new IllegalArgumentException(
-                    "Enter valid whole numbers for total classes and classes attended."));
-
-        } catch (Exception e) {
-            error(e);
+            JOptionPane.showMessageDialog(view,
+                    "Attendance saved successfully for " + subject + ".");
+        } catch (NumberFormatException error) {
+            showError(new IllegalArgumentException(
+                    "Enter whole numbers for total classes and classes attended."));
+        } catch (Exception error) {
+            showError(error);
         }
     }
 
-    // Load previously saved attendance for the entered subject
-
-    // Calculate absent classes, percentage and eligibility while typing
     private void updatePreview() {
-
         try {
-
             String totalText = view.totalClasses.getText().trim();
             String attendedText = view.classesAttended.getText().trim();
-
             if (totalText.isEmpty() || attendedText.isEmpty()) {
                 resetPreview();
                 return;
@@ -158,161 +122,109 @@ public class AcademicController {
 
             int total = Integer.parseInt(totalText);
             int attended = Integer.parseInt(attendedText);
-
             if (total < 0 || attended < 0 || attended > total) {
                 resetPreview();
                 return;
             }
 
             int absent = total - attended;
+            double percentage = total == 0 ? 0 : attended * 100.0 / total;
+            boolean eligible = total > 0 && percentage >= 75;
 
-            double percentage = total == 0
-                    ? 0.0
-                    : attended * 100.0 / total;
-
-            boolean eligible = total > 0 && percentage >= 75.0;
-
-            view.classesAbsentValue.setText(
-                    String.valueOf(absent));
-
-            view.attendancePercentageValue.setText(
-                    String.format("%.2f%%", percentage));
-
-            if (eligible) {
-
-                view.eligibilityValue.setText("Eligible");
-                view.eligibilityValue.setForeground(
-                        new Color(0, 140, 70));
-
-            } else {
-
-                view.eligibilityValue.setText("Not Eligible");
-                view.eligibilityValue.setForeground(Color.RED);
-            }
-
-        } catch (NumberFormatException e) {
+            view.classesAbsentValue.setText(String.valueOf(absent));
+            view.attendancePercentageValue.setText(String.format("%.2f%%", percentage));
+            view.eligibilityValue.setText(eligible ? "Eligible" : "Not Eligible");
+            view.eligibilityValue.setForeground(eligible
+                    ? new Color(0, 140, 70)
+                    : Color.RED);
+        } catch (NumberFormatException error) {
             resetPreview();
         }
     }
 
-    // Reset calculated values
     private void resetPreview() {
-
         view.classesAbsentValue.setText("0");
         view.attendancePercentageValue.setText("0.00%");
         view.eligibilityValue.setText("Not Eligible");
         view.eligibilityValue.setForeground(Color.RED);
     }
 
-    // Clear attendance inputs when changing students
     private void clearAttendanceInputs() {
-
         view.attendanceSubject.setText("");
         view.totalClasses.setText("");
         view.classesAttended.setText("");
-
         resetPreview();
     }
 
-    // Save examination marks
     private void saveMark() {
-
         try {
-
-            String sub = view.subject.getText().trim();
+            String subject = view.subject.getText().trim();
             String exam = view.exam.getText().trim();
-
-            if (sub.isEmpty() || exam.isEmpty()) {
-                throw new IllegalArgumentException(
-                        "Subject and exam name are required.");
+            if (subject.isEmpty() || exam.isEmpty()) {
+                throw new IllegalArgumentException("Subject and exam name are required.");
             }
 
-            double sc = Double.parseDouble(
-                    view.score.getText().trim());
-
-            double mx = Double.parseDouble(
-                    view.maxScore.getText().trim());
-
-            if (mx <= 0 || sc < 0 || sc > mx) {
+            double score = Double.parseDouble(view.score.getText().trim());
+            double maximum = Double.parseDouble(view.maxScore.getText().trim());
+            if (maximum <= 0 || score < 0 || score > maximum) {
                 throw new IllegalArgumentException(
                         "Marks must be between 0 and maximum marks.");
             }
 
-            marks.insert(sid(), sub, exam, sc, mx);
-
+            marks.insert(selectedStudentId(), subject, exam, score, maximum);
             loadRecords();
-
-            JOptionPane.showMessageDialog(
-                    view,
-                    "Marks saved. Grade: " +
-                            new Mark(0, 0, sub, exam, sc, mx).getGrade());
-
-        } catch (NumberFormatException e) {
-
-            error(new IllegalArgumentException(
-                    "Enter valid numeric marks."));
-
-        } catch (Exception e) {
-            error(e);
+            JOptionPane.showMessageDialog(view,
+                    "Marks saved. Grade: " + Mark.gradeForPercentage(score * 100 / maximum));
+        } catch (NumberFormatException error) {
+            showError(new IllegalArgumentException("Enter valid numeric marks."));
+        } catch (Exception error) {
+            showError(error);
         }
     }
 
-    // Load attendance and marks tables
     public void loadRecords() {
+        DefaultTableModel attendanceTable =
+                (DefaultTableModel) view.attendanceTable.getModel();
+        DefaultTableModel marksTable =
+                (DefaultTableModel) view.marksTable.getModel();
+        attendanceTable.setRowCount(0);
+        marksTable.setRowCount(0);
 
         Object selected = view.student.getSelectedItem();
-
-        DefaultTableModel a = (DefaultTableModel) view.attendanceTable.getModel();
-
-        DefaultTableModel m = (DefaultTableModel) view.marksTable.getModel();
-
-        a.setRowCount(0);
-        m.setRowCount(0);
-
-        if (!(selected instanceof AcademicPanel.StudentChoice x)) {
+        if (!(selected instanceof AcademicPanel.StudentChoice choice)) {
             resetPreview();
             return;
         }
 
         try {
-
-            // Load subject-wise attendance
-            for (AttendanceDAO.AttendanceSummary r : attendance.findByStudent(x.id)) {
-
-                a.addRow(new Object[] {
-                        r.getSubject(),
-                        r.getTotalClasses(),
-                        r.getClassesAttended(),
-                        r.getClassesAbsent(),
-                        String.format("%.2f%%", r.getPercentage()),
-                        r.isEligible() ? "Eligible" : "Not Eligible"
+            for (AttendanceData.AttendanceSummary record :
+                    attendance.findByStudent(choice.id)) {
+                attendanceTable.addRow(new Object[]{
+                        record.subject(),
+                        record.totalClasses(),
+                        record.classesAttended(),
+                        record.classesAbsent(),
+                        String.format("%.2f%%", record.percentage()),
+                        record.eligible() ? "Eligible" : "Not Eligible"
                 });
             }
 
-            // Load examination marks
-            for (Mark r : marks.findByStudent(x.id)) {
-
-                m.addRow(new Object[] {
-                        r.getExamName(),
-                        r.getSubject(),
-                        r.getScore(),
-                        r.getMaxScore(),
-                        r.getGrade()
+            for (Mark record : marks.findByStudent(choice.id)) {
+                marksTable.addRow(new Object[]{
+                        record.getExamName(),
+                        record.getSubject(),
+                        record.getScore(),
+                        record.getMaxScore(),
+                        record.getGrade()
                 });
             }
-
-        } catch (Exception e) {
-            error(e);
+        } catch (Exception error) {
+            showError(error);
         }
     }
 
-    // Display errors
-    private void error(Exception e) {
-
-        JOptionPane.showMessageDialog(
-                view,
-                e.getMessage(),
-                "Academic Records Error",
-                JOptionPane.ERROR_MESSAGE);
+    private void showError(Exception error) {
+        JOptionPane.showMessageDialog(view, error.getMessage(),
+                "Academic Records Error", JOptionPane.ERROR_MESSAGE);
     }
 }

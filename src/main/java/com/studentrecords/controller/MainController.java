@@ -1,27 +1,37 @@
 package com.studentrecords.controller;
 
-import com.studentrecords.dao.*;
-import com.studentrecords.view.*;
+import com.studentrecords.model.AttendanceData;
+import com.studentrecords.model.MarkData;
+import com.studentrecords.model.StudentData;
+import com.studentrecords.view.MainView;
 
 public class MainController {
+
     private final MainView view;
-    private final StudentController studentController;
     private final AcademicController academicController;
     private final ReportController reportController;
 
     public MainController(MainView view) {
         this.view = view;
-        StudentDAO sd = new StudentDAO();
-        AttendanceDAO ad = new AttendanceDAO();
-        MarkDAO md = new MarkDAO();
-        studentController = new StudentController(sd, view.studentPanel);
-        academicController = new AcademicController(sd, ad, md, view.academicPanel);
-        reportController = new ReportController(sd, ad, md, view.reportPanel);
-        view.tabs.addChangeListener(e -> {
-            if (view.tabs.getSelectedComponent() == view.academicPanel)
-                academicController.loadStudents();
-            if (view.tabs.getSelectedComponent() == view.reportPanel)
-                reportController.loadStudents();
-        });
+
+        StudentData students = new StudentData();
+        AttendanceData attendance = new AttendanceData();
+        MarkData marks = new MarkData();
+
+        new StudentController(students, view.studentPanel);
+        academicController = new AcademicController(
+                students, attendance, marks, view.academicPanel);
+        reportController = new ReportController(
+                students, attendance, marks, view.reportPanel);
+
+        view.tabs.addChangeListener(event -> refreshSelectedTab());
+    }
+
+    private void refreshSelectedTab() {
+        if (view.tabs.getSelectedComponent() == view.academicPanel) {
+            academicController.loadStudents();
+        } else if (view.tabs.getSelectedComponent() == view.reportPanel) {
+            reportController.loadStudents();
+        }
     }
 }

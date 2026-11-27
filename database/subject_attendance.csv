@@ -1,0 +1,361 @@
+student_id,subject,total_classes,classes_attended
+1,Design and Analysis of Algorithms,46,36
+1,Operating Systems,44,31
+1,Computer Organization and Architecture,42,35
+1,Discrete Mathematics,40,30
+1,Database Management Systems,45,35
+1,Formal Language and Automata Theory,38,29
+2,Design and Analysis of Algorithms,46,40
+2,Operating Systems,44,36
+2,Computer Organization and Architecture,42,35
+2,Discrete Mathematics,40,32
+2,Database Management Systems,45,32
+2,Formal Language and Automata Theory,38,32
+3,Design and Analysis of Algorithms,46,45
+3,Operating Systems,44,38
+3,Computer Organization and Architecture,42,37
+3,Discrete Mathematics,40,36
+3,Database Management Systems,45,40
+3,Formal Language and Automata Theory,38,34
+4,Design and Analysis of Algorithms,46,42
+4,Operating Systems,44,37
+4,Computer Organization and Architecture,42,33
+4,Discrete Mathematics,40,33
+4,Database Management Systems,45,38
+4,Formal Language and Automata Theory,38,32
+5,Design and Analysis of Algorithms,46,42
+5,Operating Systems,44,39
+5,Computer Organization and Architecture,42,36
+5,Discrete Mathematics,40,35
+5,Database Management Systems,45,37
+5,Formal Language and Automata Theory,38,29
+6,Design and Analysis of Algorithms,46,33
+6,Operating Systems,44,35
+6,Computer Organization and Architecture,42,34
+6,Discrete Mathematics,40,29
+6,Database Management Systems,45,38
+6,Formal Language and Automata Theory,38,29
+7,Design and Analysis of Algorithms,46,38
+7,Operating Systems,44,31
+7,Computer Organization and Architecture,42,34
+7,Discrete Mathematics,40,35
+7,Database Management Systems,45,31
+7,Formal Language and Automata Theory,38,30
+8,Design and Analysis of Algorithms,46,26
+8,Operating Systems,44,34
+8,Computer Organization and Architecture,42,27
+8,Discrete Mathematics,40,26
+8,Database Management Systems,45,27
+8,Formal Language and Automata Theory,38,21
+9,Design and Analysis of Algorithms,46,21
+9,Operating Systems,44,30
+9,Computer Organization and Architecture,42,28
+9,Discrete Mathematics,40,25
+9,Database Management Systems,45,28
+9,Formal Language and Automata Theory,38,19
+10,Design and Analysis of Algorithms,46,32
+10,Operating Systems,44,28
+10,Computer Organization and Architecture,42,28
+10,Discrete Mathematics,40,28
+10,Database Management Systems,45,36
+10,Formal Language and Automata Theory,38,23
+11,Design and Analysis of Algorithms,46,27
+11,Operating Systems,44,25
+11,Computer Organization and Architecture,42,25
+11,Discrete Mathematics,40,22
+11,Database Management Systems,45,23
+11,Formal Language and Automata Theory,38,21
+12,Design and Analysis of Algorithms,46,27
+12,Operating Systems,44,29
+12,Computer Organization and Architecture,42,25
+12,Discrete Mathematics,40,24
+12,Database Management Systems,45,25
+12,Formal Language and Automata Theory,38,23
+13,Design and Analysis of Algorithms,46,39
+13,Operating Systems,44,40
+13,Computer Organization and Architecture,42,37
+13,Discrete Mathematics,40,40
+13,Database Management Systems,45,36
+13,Formal Language and Automata Theory,38,37
+14,Design and Analysis of Algorithms,46,30
+14,Operating Systems,44,28
+14,Computer Organization and Architecture,42,20
+14,Discrete Mathematics,40,22
+14,Database Management Systems,45,29
+14,Formal Language and Automata Theory,38,19
+15,Design and Analysis of Algorithms,46,34
+15,Operating Systems,44,27
+15,Computer Organization and Architecture,42,32
+15,Discrete Mathematics,40,29
+15,Database Management Systems,45,35
+15,Formal Language and Automata Theory,38,31
+16,Design and Analysis of Algorithms,46,39
+16,Operating Systems,44,39
+16,Computer Organization and Architecture,42,32
+16,Discrete Mathematics,40,34
+16,Database Management Systems,45,38
+16,Formal Language and Automata Theory,38,33
+17,Design and Analysis of Algorithms,46,26
+17,Operating Systems,44,28
+17,Computer Organization and Architecture,42,27
+17,Discrete Mathematics,40,27
+17,Database Management Systems,45,33
+17,Formal Language and Automata Theory,38,20
+18,Design and Analysis of Algorithms,46,38
+18,Operating Systems,44,43
+18,Computer Organization and Architecture,42,42
+18,Discrete Mathematics,40,37
+18,Database Management Systems,45,40
+18,Formal Language and Automata Theory,38,35
+19,Design and Analysis of Algorithms,46,33
+19,Operating Systems,44,31
+19,Computer Organization and Architecture,42,28
+19,Discrete Mathematics,40,26
+19,Database Management Systems,45,30
+19,Formal Language and Automata Theory,38,26
+20,Design and Analysis of Algorithms,46,32
+20,Operating Systems,44,31
+20,Computer Organization and Architecture,42,27
+20,Discrete Mathematics,40,28
+20,Database Management Systems,45,36
+20,Formal Language and Automata Theory,38,26
+21,Design and Analysis of Algorithms,46,44
+21,Operating Systems,44,37
+21,Computer Organization and Architecture,42,39
+21,Discrete Mathematics,40,37
+21,Database Management Systems,45,39
+21,Formal Language and Automata Theory,38,36
+22,Design and Analysis of Algorithms,46,44
+22,Operating Systems,44,42
+22,Computer Organization and Architecture,42,41
+22,Discrete Mathematics,40,36
+22,Database Management Systems,45,40
+22,Formal Language and Automata Theory,38,35
+23,Design and Analysis of Algorithms,46,33
+23,Operating Systems,44,29
+23,Computer Organization and Architecture,42,29
+23,Discrete Mathematics,40,26
+23,Database Management Systems,45,34
+23,Formal Language and Automata Theory,38,33
+24,Design and Analysis of Algorithms,46,35
+24,Operating Systems,44,34
+24,Computer Organization and Architecture,42,33
+24,Discrete Mathematics,40,29
+24,Database Management Systems,45,38
+24,Formal Language and Automata Theory,38,27
+25,Design and Analysis of Algorithms,46,30
+25,Operating Systems,44,34
+25,Computer Organization and Architecture,42,32
+25,Discrete Mathematics,40,33
+25,Database Management Systems,45,32
+25,Formal Language and Automata Theory,38,29
+26,Design and Analysis of Algorithms,46,33
+26,Operating Systems,44,32
+26,Computer Organization and Architecture,42,34
+26,Discrete Mathematics,40,30
+26,Database Management Systems,45,36
+26,Formal Language and Automata Theory,38,33
+27,Design and Analysis of Algorithms,46,38
+27,Operating Systems,44,38
+27,Computer Organization and Architecture,42,33
+27,Discrete Mathematics,40,25
+27,Database Management Systems,45,37
+27,Formal Language and Automata Theory,38,28
+28,Design and Analysis of Algorithms,46,34
+28,Operating Systems,44,29
+28,Computer Organization and Architecture,42,28
+28,Discrete Mathematics,40,34
+28,Database Management Systems,45,43
+28,Formal Language and Automata Theory,38,30
+29,Design and Analysis of Algorithms,46,34
+29,Operating Systems,44,32
+29,Computer Organization and Architecture,42,28
+29,Discrete Mathematics,40,29
+29,Database Management Systems,45,25
+29,Formal Language and Automata Theory,38,28
+30,Design and Analysis of Algorithms,46,40
+30,Operating Systems,44,42
+30,Computer Organization and Architecture,42,40
+30,Discrete Mathematics,40,37
+30,Database Management Systems,45,40
+30,Formal Language and Automata Theory,38,32
+31,Design and Analysis of Algorithms,46,35
+31,Operating Systems,44,35
+31,Computer Organization and Architecture,42,34
+31,Discrete Mathematics,40,30
+31,Database Management Systems,45,38
+31,Formal Language and Automata Theory,38,25
+32,Design and Analysis of Algorithms,46,25
+32,Operating Systems,44,30
+32,Computer Organization and Architecture,42,29
+32,Discrete Mathematics,40,27
+32,Database Management Systems,45,30
+32,Formal Language and Automata Theory,38,25
+33,Design and Analysis of Algorithms,46,28
+33,Operating Systems,44,25
+33,Computer Organization and Architecture,42,28
+33,Discrete Mathematics,40,18
+33,Database Management Systems,45,26
+33,Formal Language and Automata Theory,38,21
+34,Design and Analysis of Algorithms,46,44
+34,Operating Systems,44,38
+34,Computer Organization and Architecture,42,36
+34,Discrete Mathematics,40,33
+34,Database Management Systems,45,38
+34,Formal Language and Automata Theory,38,31
+35,Design and Analysis of Algorithms,46,38
+35,Operating Systems,44,34
+35,Computer Organization and Architecture,42,34
+35,Discrete Mathematics,40,34
+35,Database Management Systems,45,36
+35,Formal Language and Automata Theory,38,33
+36,Design and Analysis of Algorithms,46,31
+36,Operating Systems,44,33
+36,Computer Organization and Architecture,42,37
+36,Discrete Mathematics,40,33
+36,Database Management Systems,45,38
+36,Formal Language and Automata Theory,38,28
+37,Design and Analysis of Algorithms,46,33
+37,Operating Systems,44,24
+37,Computer Organization and Architecture,42,28
+37,Discrete Mathematics,40,27
+37,Database Management Systems,45,24
+37,Formal Language and Automata Theory,38,24
+38,Design and Analysis of Algorithms,46,35
+38,Operating Systems,44,35
+38,Computer Organization and Architecture,42,37
+38,Discrete Mathematics,40,35
+38,Database Management Systems,45,37
+38,Formal Language and Automata Theory,38,32
+39,Design and Analysis of Algorithms,46,42
+39,Operating Systems,44,44
+39,Computer Organization and Architecture,42,36
+39,Discrete Mathematics,40,37
+39,Database Management Systems,45,45
+39,Formal Language and Automata Theory,38,38
+40,Design and Analysis of Algorithms,46,37
+40,Operating Systems,44,36
+40,Computer Organization and Architecture,42,36
+40,Discrete Mathematics,40,34
+40,Database Management Systems,45,42
+40,Formal Language and Automata Theory,38,31
+41,Design and Analysis of Algorithms,46,38
+41,Operating Systems,44,41
+41,Computer Organization and Architecture,42,35
+41,Discrete Mathematics,40,36
+41,Database Management Systems,45,39
+41,Formal Language and Automata Theory,38,32
+42,Design and Analysis of Algorithms,46,26
+42,Operating Systems,44,26
+42,Computer Organization and Architecture,42,20
+42,Discrete Mathematics,40,23
+42,Database Management Systems,45,32
+42,Formal Language and Automata Theory,38,21
+43,Design and Analysis of Algorithms,46,38
+43,Operating Systems,44,34
+43,Computer Organization and Architecture,42,36
+43,Discrete Mathematics,40,34
+43,Database Management Systems,45,38
+43,Formal Language and Automata Theory,38,31
+44,Design and Analysis of Algorithms,46,42
+44,Operating Systems,44,42
+44,Computer Organization and Architecture,42,41
+44,Discrete Mathematics,40,39
+44,Database Management Systems,45,44
+44,Formal Language and Automata Theory,38,33
+45,Design and Analysis of Algorithms,46,37
+45,Operating Systems,44,36
+45,Computer Organization and Architecture,42,32
+45,Discrete Mathematics,40,28
+45,Database Management Systems,45,35
+45,Formal Language and Automata Theory,38,27
+46,Design and Analysis of Algorithms,46,30
+46,Operating Systems,44,30
+46,Computer Organization and Architecture,42,26
+46,Discrete Mathematics,40,28
+46,Database Management Systems,45,30
+46,Formal Language and Automata Theory,38,23
+47,Design and Analysis of Algorithms,46,31
+47,Operating Systems,44,31
+47,Computer Organization and Architecture,42,27
+47,Discrete Mathematics,40,26
+47,Database Management Systems,45,27
+47,Formal Language and Automata Theory,38,24
+48,Design and Analysis of Algorithms,46,41
+48,Operating Systems,44,44
+48,Computer Organization and Architecture,42,38
+48,Discrete Mathematics,40,40
+48,Database Management Systems,45,45
+48,Formal Language and Automata Theory,38,38
+49,Design and Analysis of Algorithms,46,38
+49,Operating Systems,44,35
+49,Computer Organization and Architecture,42,34
+49,Discrete Mathematics,40,33
+49,Database Management Systems,45,36
+49,Formal Language and Automata Theory,38,29
+50,Design and Analysis of Algorithms,46,41
+50,Operating Systems,44,33
+50,Computer Organization and Architecture,42,33
+50,Discrete Mathematics,40,29
+50,Database Management Systems,45,35
+50,Formal Language and Automata Theory,38,34
+51,Design and Analysis of Algorithms,46,27
+51,Operating Systems,44,25
+51,Computer Organization and Architecture,42,29
+51,Discrete Mathematics,40,25
+51,Database Management Systems,45,26
+51,Formal Language and Automata Theory,38,23
+52,Design and Analysis of Algorithms,46,40
+52,Operating Systems,44,38
+52,Computer Organization and Architecture,42,42
+52,Discrete Mathematics,40,40
+52,Database Management Systems,45,45
+52,Formal Language and Automata Theory,38,38
+53,Design and Analysis of Algorithms,46,36
+53,Operating Systems,44,27
+53,Computer Organization and Architecture,42,20
+53,Discrete Mathematics,40,27
+53,Database Management Systems,45,26
+53,Formal Language and Automata Theory,38,22
+54,Design and Analysis of Algorithms,46,44
+54,Operating Systems,44,33
+54,Computer Organization and Architecture,42,33
+54,Discrete Mathematics,40,34
+54,Database Management Systems,45,39
+54,Formal Language and Automata Theory,38,29
+55,Design and Analysis of Algorithms,46,36
+55,Operating Systems,44,38
+55,Computer Organization and Architecture,42,35
+55,Discrete Mathematics,40,34
+55,Database Management Systems,45,38
+55,Formal Language and Automata Theory,38,31
+56,Design and Analysis of Algorithms,46,46
+56,Operating Systems,44,42
+56,Computer Organization and Architecture,42,42
+56,Discrete Mathematics,40,38
+56,Database Management Systems,45,43
+56,Formal Language and Automata Theory,38,38
+57,Design and Analysis of Algorithms,46,28
+57,Operating Systems,44,26
+57,Computer Organization and Architecture,42,32
+57,Discrete Mathematics,40,22
+57,Database Management Systems,45,29
+57,Formal Language and Automata Theory,38,26
+58,Design and Analysis of Algorithms,46,34
+58,Operating Systems,44,39
+58,Computer Organization and Architecture,42,33
+58,Discrete Mathematics,40,29
+58,Database Management Systems,45,34
+58,Formal Language and Automata Theory,38,32
+59,Design and Analysis of Algorithms,46,44
+59,Operating Systems,44,41
+59,Computer Organization and Architecture,42,36
+59,Discrete Mathematics,40,34
+59,Database Management Systems,45,42
+59,Formal Language and Automata Theory,38,36
+60,Design and Analysis of Algorithms,46,33
+60,Operating Systems,44,26
+60,Computer Organization and Architecture,42,27
+60,Discrete Mathematics,40,28
+60,Database Management Systems,45,28
+60,Formal Language and Automata Theory,38,27

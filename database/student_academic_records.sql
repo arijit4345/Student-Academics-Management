@@ -1,4 +1,3 @@
--- Run this script in MySQL Workbench or the MySQL command line.
 CREATE DATABASE IF NOT EXISTS student_academic_records;
 USE student_academic_records;
 
@@ -15,13 +14,18 @@ CREATE TABLE IF NOT EXISTS students (
     department VARCHAR(100)
 ) ENGINE=InnoDB;
 
-CREATE TABLE IF NOT EXISTS attendance (
+CREATE TABLE IF NOT EXISTS subject_attendance (
     id INT PRIMARY KEY AUTO_INCREMENT,
     student_id INT NOT NULL,
-    attendance_date DATE NOT NULL,
-    status ENUM('Present','Absent','Late') NOT NULL,
-    UNIQUE KEY uq_student_date(student_id, attendance_date),
-    CONSTRAINT fk_attendance_student FOREIGN KEY(student_id) REFERENCES students(id) ON DELETE CASCADE
+    subject VARCHAR(100) NOT NULL,
+    total_classes INT NOT NULL DEFAULT 0,
+    classes_attended INT NOT NULL DEFAULT 0,
+    UNIQUE KEY uq_student_subject(student_id, subject),
+    CONSTRAINT fk_subject_attendance_student
+        FOREIGN KEY (student_id) REFERENCES students(id) ON DELETE CASCADE,
+    CONSTRAINT chk_subject_attendance_counts
+        CHECK (total_classes >= 0 AND classes_attended >= 0
+               AND classes_attended <= total_classes)
 ) ENGINE=InnoDB;
 
 CREATE TABLE IF NOT EXISTS marks (
@@ -31,5 +35,6 @@ CREATE TABLE IF NOT EXISTS marks (
     exam_name VARCHAR(100) NOT NULL,
     score DECIMAL(7,2) NOT NULL,
     max_score DECIMAL(7,2) NOT NULL,
-    CONSTRAINT fk_marks_student FOREIGN KEY(student_id) REFERENCES students(id) ON DELETE CASCADE
+    CONSTRAINT fk_marks_student
+        FOREIGN KEY (student_id) REFERENCES students(id) ON DELETE CASCADE
 ) ENGINE=InnoDB;

@@ -6,12 +6,16 @@ import com.studentrecords.model.StudentData;
 import com.studentrecords.model.Mark;
 import com.studentrecords.model.Student;
 import com.studentrecords.view.AcademicPanel;
+import com.studentrecords.view.StudentSearchPanel;
 
 import javax.swing.JOptionPane;
 import javax.swing.event.DocumentEvent;
 import javax.swing.event.DocumentListener;
 import javax.swing.table.DefaultTableModel;
 import java.awt.Color;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
 
 public class AcademicController {
 
@@ -19,6 +23,8 @@ public class AcademicController {
     private final AttendanceData attendance;
     private final MarkData marks;
     private final AcademicPanel view;
+    private final List<Student> studentList = new ArrayList<>();
+    private StudentSearchPanel.StudentChoice selectedStudent;
 
     public AcademicController(StudentData students, AttendanceData attendance,
                               MarkData marks, AcademicPanel view) {
@@ -28,10 +34,8 @@ public class AcademicController {
         this.view = view;
 
         view.refresh.addActionListener(event -> loadStudents());
-        view.student.addActionListener(event -> {
-            clearAttendanceInputs();
-            loadRecords();
-        });
+        view.studentSearch.search.addActionListener(event -> searchStudents());
+        view.studentSearch.select.addActionListener(event -> selectStudent());
         view.saveAttendance.addActionListener(event -> saveAttendance());
         view.saveMark.addActionListener(event -> saveMark());
 
@@ -59,25 +63,49 @@ public class AcademicController {
 
     public void loadStudents() {
         try {
-            view.student.removeAllItems();
-            for (Student student : students.findAll()) {
-                view.student.addItem(new AcademicPanel.StudentChoice(
-                        student.getId(),
-                        student.getRollNumber() + " - " + student.getName()));
-            }
+            studentList.clear();
+            studentList.addAll(students.findAll());
+            selectedStudent = null;
+            view.studentSearch.clear();
             loadRecords();
         } catch (Exception error) {
             showError(error);
         }
     }
 
-    private int selectedStudentId() {
-        AcademicPanel.StudentChoice choice =
-                (AcademicPanel.StudentChoice) view.student.getSelectedItem();
-        if (choice == null) {
-            throw new IllegalArgumentException("Register a student first.");
+    private void searchStudents() {
+        selectedStudent = null;
+        clearAttendanceInputs();
+        loadRecords();
+        String name = view.studentSearch.nameSearch.getText().trim().toLowerCase(Locale.ROOT);
+        List<StudentSearchPanel.StudentChoice> matches = new ArrayList<>();
+        if (!name.isEmpty()) {
+            for (Student student : studentList) {
+                if (student.getName().toLowerCase(Locale.ROOT).contains(name)) {
+                    matches.add(new StudentSearchPanel.StudentChoice(student.getId(),
+                            student.getName() + " - " + student.getRollNumber()));
+                }
+            }
         }
-        return choice.id;
+        view.studentSearch.showResults(matches);
+    }
+
+    private void selectStudent() {
+        selectedStudent = view.studentSearch.getResultSelection();
+        if (selectedStudent == null) {
+            showError(new IllegalArgumentException("Search for and select a student first."));
+            return;
+        }
+        view.studentSearch.setSelectedStudent(selectedStudent);
+        clearAttendanceInputs();
+        loadRecords();
+    }
+
+    private int selectedStudentId() {
+        if (selectedStudent == null) {
+            throw new IllegalArgumentException("Search for and select a student first.");
+        }
+        return selectedStudent.id;
     }
 
     private void saveAttendance() {
@@ -190,15 +218,14 @@ public class AcademicController {
         attendanceTable.setRowCount(0);
         marksTable.setRowCount(0);
 
-        Object selected = view.student.getSelectedItem();
-        if (!(selected instanceof AcademicPanel.StudentChoice choice)) {
+        if (selectedStudent == null) {
             resetPreview();
             return;
         }
 
         try {
             for (AttendanceData.AttendanceSummary record :
-                    attendance.findByStudent(choice.id)) {
+                    attendance.findByStudent(selectedStudent.id)) {
                 attendanceTable.addRow(new Object[]{
                         record.subject(),
                         record.totalClasses(),
@@ -209,7 +236,7 @@ public class AcademicController {
                 });
             }
 
-            for (Mark record : marks.findByStudent(choice.id)) {
+            for (Mark record : marks.findByStudent(selectedStudent.id)) {
                 marksTable.addRow(new Object[]{
                         record.getExamName(),
                         record.getSubject(),

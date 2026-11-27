@@ -11,9 +11,9 @@ The MySQL Connector/J driver is included in `lib/`.
 
 ## Set up the database
 
-Run `database/student_academic_records.sql` in MySQL Workbench or from the MySQL command line. It creates the `student_academic_records` database and its tables.
+Run `database/student_academic_records.sql` in MySQL Workbench or from the MySQL command line. It creates the database and all required tables.
 
-Set your MySQL username and password in `src/main/resources/database.properties`.
+Set your MySQL username and password in `src/main/resources/database.properties`. The application checks the connection when it starts.
 
 ## Build and run on Windows
 
@@ -22,6 +22,7 @@ Double-click `run.bat` or run it from a terminal in the project folder. It compi
 ## Features
 
 - Register, update, delete and list students.
+- Search for a student by name in academic records and performance reports.
 - Save attendance by student and subject; attendance of 75% or higher is marked eligible.
 - Save exam marks and calculate letter grades.
 - Generate and export individual performance reports as TXT files.

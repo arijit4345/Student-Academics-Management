@@ -5,14 +5,17 @@ import com.studentrecords.model.MarkData;
 import com.studentrecords.model.StudentData;
 import com.studentrecords.model.Mark;
 import com.studentrecords.model.Student;
-import com.studentrecords.view.AcademicPanel;
 import com.studentrecords.view.ReportPanel;
+import com.studentrecords.view.StudentSearchPanel;
 
 import javax.swing.JFileChooser;
 import javax.swing.JOptionPane;
 import java.io.File;
 import java.io.IOException;
 import java.nio.file.Files;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
 
 public class ReportController {
 
@@ -20,6 +23,8 @@ public class ReportController {
     private final AttendanceData attendance;
     private final MarkData marks;
     private final ReportPanel view;
+    private final List<Student> studentList = new ArrayList<>();
+    private StudentSearchPanel.StudentChoice selectedStudent;
     private String latestReport = "";
 
     public ReportController(StudentData students, AttendanceData attendance,
@@ -31,41 +36,69 @@ public class ReportController {
 
         view.generate.addActionListener(event -> generate());
         view.export.addActionListener(event -> export());
+        view.studentSearch.search.addActionListener(event -> searchStudents());
+        view.studentSearch.select.addActionListener(event -> selectStudent());
         loadStudents();
     }
 
     public void loadStudents() {
         try {
-            view.student.removeAllItems();
-            for (Student student : students.findAll()) {
-                view.student.addItem(new AcademicPanel.StudentChoice(
-                        student.getId(),
-                        student.getRollNumber() + " - " + student.getName()));
-            }
+            studentList.clear();
+            studentList.addAll(students.findAll());
+            selectedStudent = null;
+            view.studentSearch.clear();
+            latestReport = "";
+            view.report.setText("");
         } catch (Exception error) {
             showError(error);
         }
     }
 
+    private void searchStudents() {
+        selectedStudent = null;
+        latestReport = "";
+        view.report.setText("");
+        String name = view.studentSearch.nameSearch.getText().trim().toLowerCase(Locale.ROOT);
+        List<StudentSearchPanel.StudentChoice> matches = new ArrayList<>();
+        if (!name.isEmpty()) {
+            for (Student student : studentList) {
+                if (student.getName().toLowerCase(Locale.ROOT).contains(name)) {
+                    matches.add(new StudentSearchPanel.StudentChoice(student.getId(),
+                            student.getName() + " - " + student.getRollNumber()));
+                }
+            }
+        }
+        view.studentSearch.showResults(matches);
+    }
+
+    private void selectStudent() {
+        selectedStudent = view.studentSearch.getResultSelection();
+        if (selectedStudent == null) {
+            showError(new IllegalArgumentException("Search for and select a student first."));
+            return;
+        }
+        view.studentSearch.setSelectedStudent(selectedStudent);
+        latestReport = "";
+        view.report.setText("");
+    }
+
     private void generate() {
         try {
-            AcademicPanel.StudentChoice choice =
-                    (AcademicPanel.StudentChoice) view.student.getSelectedItem();
-            if (choice == null) {
-                throw new IllegalArgumentException("No student selected.");
+            if (selectedStudent == null) {
+                throw new IllegalArgumentException("Search for and select a student first.");
             }
 
-            Student student = students.findById(choice.id).orElseThrow();
+            Student student = students.findById(selectedStudent.id).orElseThrow();
             StringBuilder report = new StringBuilder();
             appendStudentDetails(report, student);
             report.append("\nATTENDANCE\n----------\n")
                     .append("Attendance percentage: ")
-                    .append(String.format("%.2f%%", attendance.percentage(choice.id)))
+                    .append(String.format("%.2f%%", attendance.percentage(selectedStudent.id)))
                     .append("\n\nEXAMINATION RESULTS\n-------------------\n");
 
             double totalScore = 0;
             double totalMaximum = 0;
-            for (Mark mark : marks.findByStudent(choice.id)) {
+            for (Mark mark : marks.findByStudent(selectedStudent.id)) {
                 report.append(String.format(
                         "%-18s %-18s %7.2f / %-7.2f Grade: %s%n",
                         mark.getExamName(), mark.getSubject(), mark.getScore(),

@@ -10,7 +10,7 @@ import javax.swing.UIManager;
 public class Main {
 
     public static void main(String[] args) {
-        Database.initialize();
+        Database.checkConnection();
 
         SwingUtilities.invokeLater(() -> {
             try {

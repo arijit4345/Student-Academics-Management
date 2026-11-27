@@ -7,8 +7,7 @@ import java.awt.*;
 
 public class AcademicPanel extends JPanel {
 
-    // Student selection
-    public final JComboBox<StudentChoice> student = new JComboBox<>();
+    public final StudentSearchPanel studentSearch = new StudentSearchPanel();
 
     // Subject-wise attendance inputs
     public final JTextField attendanceSubject = new JTextField(15);
@@ -80,20 +79,10 @@ public class AcademicPanel extends JPanel {
         JPanel forms = new JPanel();
         forms.setLayout(new BoxLayout(forms, BoxLayout.Y_AXIS));
 
-        // Student selection section
-        JPanel studentPanel = new JPanel(new FlowLayout(FlowLayout.LEFT, 12, 8));
-
-        studentPanel.setBorder(
-                BorderFactory.createTitledBorder("Student Selection")
-        );
-
-        student.setPreferredSize(new Dimension(300, 32));
-
         styleButton(refresh);
-
-        studentPanel.add(new JLabel("Select Student:"));
-        studentPanel.add(student);
-        studentPanel.add(refresh);
+        JPanel studentPanel = new JPanel(new BorderLayout());
+        studentPanel.add(studentSearch, BorderLayout.CENTER);
+        studentPanel.add(refresh, BorderLayout.EAST);
 
         // Attendance form
         JPanel attendancePanel = new JPanel(new GridBagLayout());
@@ -274,20 +263,4 @@ public class AcademicPanel extends JPanel {
         return card;
     }
 
-    // Student dropdown item
-    public static class StudentChoice {
-
-        public final int id;
-        public final String label;
-
-        public StudentChoice(int id, String label) {
-            this.id = id;
-            this.label = label;
-        }
-
-        @Override
-        public String toString() {
-            return label;
-        }
-    }
 }

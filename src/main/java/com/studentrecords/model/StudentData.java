@@ -1,6 +1,5 @@
 package com.studentrecords.model;
 
-import com.studentrecords.model.Student;
 import com.studentrecords.util.Database;
 
 import java.sql.Connection;

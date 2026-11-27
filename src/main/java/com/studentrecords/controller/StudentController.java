@@ -1,7 +1,7 @@
 package com.studentrecords.controller;
 
-import com.studentrecords.model.StudentData;
 import com.studentrecords.model.Student;
+import com.studentrecords.model.StudentData;
 import com.studentrecords.view.StudentPanel;
 
 import javax.swing.JOptionPane;
@@ -14,8 +14,8 @@ public class StudentController {
     private final StudentPanel view;
     private int selectedId = -1;
 
-    public StudentController(StudentData dao, StudentPanel view) {
-        this.students = dao;
+    public StudentController(StudentData students, StudentPanel view) {
+        this.students = students;
         this.view = view;
 
         view.add.addActionListener(event -> save(false));

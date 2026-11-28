@@ -23,6 +23,6 @@ Double-click `run.bat` or run it from a terminal in the project folder. It compi
 
 - Register, update, delete and list students.
 - Search for a student by name in academic records and performance reports.
-- Save attendance by student and subject; attendance of 75% or higher is marked eligible.
+- Save attendance by student and subject; calculate classes absent and attendance percentage.
 - Save exam marks and calculate letter grades.
 - Generate and export individual performance reports as TXT files.

@@ -3,6 +3,7 @@ package com.studentrecords.view;
 
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
+import javax.swing.plaf.basic.BasicScrollBarUI;
 import java.awt.*;
 
 public class AcademicPanel extends JPanel {
@@ -17,7 +18,6 @@ public class AcademicPanel extends JPanel {
     // Automatically calculated values
     public final JLabel classesAbsentValue = new JLabel("0");
     public final JLabel attendancePercentageValue = new JLabel("0.00%");
-    public final JLabel eligibilityValue = new JLabel("Not Eligible");
 
     // Examination inputs
     public final JTextField subject = new JTextField(15);
@@ -26,25 +26,19 @@ public class AcademicPanel extends JPanel {
     public final JTextField maxScore = new JTextField("100", 8);
 
     // Buttons
-    public final JButton saveAttendance =
-            new JButton("Save Attendance");
-
-    public final JButton saveMark =
-            new JButton("Save Marks");
-
-    public final JButton refresh =
-            new JButton("Refresh Records");
+    public final JButton saveAttendance = new JButton("Save Attendance");
+    public final JButton saveMark = new JButton("Save Marks");
+    public final JButton refresh = new JButton("Refresh Records");
 
     // Attendance table
     public final JTable attendanceTable =
             new JTable(new DefaultTableModel(
                     new Object[]{
-                        "Subject",
-                        "Total Classes",
-                        "Classes Attended",
-                        "Classes Absent",
-                        "Percentage",
-                        "Eligibility"
+                            "Subject",
+                            "Total Classes",
+                            "Classes Attended",
+                            "Classes Absent",
+                            "Percentage"
                     }, 0
             ) {
                 @Override
@@ -57,11 +51,11 @@ public class AcademicPanel extends JPanel {
     public final JTable marksTable =
             new JTable(new DefaultTableModel(
                     new Object[]{
-                        "Exam",
-                        "Subject",
-                        "Score",
-                        "Out Of",
-                        "Grade"
+                            "Exam",
+                            "Subject",
+                            "Score",
+                            "Out Of",
+                            "Grade"
                     }, 0
             ) {
                 @Override
@@ -80,6 +74,7 @@ public class AcademicPanel extends JPanel {
         forms.setLayout(new BoxLayout(forms, BoxLayout.Y_AXIS));
 
         styleButton(refresh);
+
         JPanel studentPanel = new JPanel(new BorderLayout());
         studentPanel.add(studentSearch, BorderLayout.CENTER);
         studentPanel.add(refresh, BorderLayout.EAST);
@@ -93,7 +88,6 @@ public class AcademicPanel extends JPanel {
 
         addPair(attendancePanel, "Subject:", attendanceSubject, 0, 0);
         addPair(attendancePanel, "Total Classes Held:", totalClasses, 2, 0);
-
         addPair(attendancePanel, "Classes Attended:", classesAttended, 0, 1);
 
         styleButton(saveAttendance);
@@ -109,28 +103,21 @@ public class AcademicPanel extends JPanel {
         attendancePanel.add(saveAttendance, buttonConstraints);
 
         // Attendance summary cards
-        JPanel summary = new JPanel(new GridLayout(1, 3, 12, 8));
+        JPanel summary = new JPanel(new GridLayout(1, 2, 12, 8));
 
         summary.setBorder(
                 BorderFactory.createTitledBorder("Attendance Summary")
         );
 
-        summary.add(
-                createSummaryCard("Classes Absent", classesAbsentValue)
-        );
+        summary.add(createSummaryCard("Classes Absent", classesAbsentValue));
 
-        summary.add(
-                createSummaryCard(
-                        "Attendance Percentage",
-                        attendancePercentageValue
-                )
-        );
-
-        summary.add(
-                createSummaryCard("Exam Eligibility", eligibilityValue)
-        );
+        summary.add(createSummaryCard(
+                "Attendance Percentage",
+                attendancePercentageValue
+        ));
 
         
+
         // Examination marks form
         JPanel marksPanel = new JPanel(new GridLayout(0, 4, 10, 10));
 
@@ -167,30 +154,108 @@ public class AcademicPanel extends JPanel {
         forms.add(Box.createVerticalStrut(8));
         forms.add(marksPanel);
 
+        // Scrollable forms section
+        JScrollPane formsScroll = new JScrollPane(forms);
 
-        add(forms, BorderLayout.NORTH);
+        formsScroll.setPreferredSize(new Dimension(1100, 280));
 
-        // Tables
+        formsScroll.setHorizontalScrollBarPolicy(
+                JScrollPane.HORIZONTAL_SCROLLBAR_NEVER
+        );
+
+        formsScroll.setVerticalScrollBarPolicy(
+                JScrollPane.VERTICAL_SCROLLBAR_AS_NEEDED
+        );
+
+        // Remove vertical scrollbar arrows
+        removeScrollArrows(formsScroll);
+
+        // Tables section
         JTabbedPane tables = new JTabbedPane();
+
+        JScrollPane attendanceScroll = new JScrollPane(attendanceTable);
+        JScrollPane marksScroll = new JScrollPane(marksTable);
+
+        // Remove vertical scrollbar arrows from tables
+        removeScrollArrows(attendanceScroll);
+        removeScrollArrows(marksScroll);
 
         tables.addTab(
                 "Subject-wise Attendance",
-                new JScrollPane(attendanceTable)
+                attendanceScroll
         );
 
         tables.addTab(
                 "Examination Marks",
-                new JScrollPane(marksTable)
+                marksScroll
         );
 
-        add(tables, BorderLayout.CENTER);
+        // Make the upper and lower sections resizable
+        JSplitPane mainSplit = new JSplitPane(
+                JSplitPane.VERTICAL_SPLIT,
+                formsScroll,
+                tables
+        );
+
+        mainSplit.setResizeWeight(0.45);
+        mainSplit.setDividerSize(8);
+        mainSplit.setOneTouchExpandable(false);
+        mainSplit.setContinuousLayout(true);
+
+        // Set initial divider position
+        mainSplit.setDividerLocation(0.45);
+
+        add(mainSplit, BorderLayout.CENTER);
 
         // Table appearance
-        attendanceTable.setRowHeight(25);
-        marksTable.setRowHeight(25);
+        attendanceTable.setRowHeight(37);
+        marksTable.setRowHeight(37);
+
+        attendanceTable.setFillsViewportHeight(true);
+        marksTable.setFillsViewportHeight(true);
+
+        // Automatically adjust columns to available width
+        attendanceTable.setAutoResizeMode(
+                JTable.AUTO_RESIZE_ALL_COLUMNS
+        );
+
+        marksTable.setAutoResizeMode(
+                JTable.AUTO_RESIZE_ALL_COLUMNS
+        );
 
         attendanceTable.getTableHeader().setReorderingAllowed(false);
         marksTable.getTableHeader().setReorderingAllowed(false);
+    }
+
+    // Remove up/down arrow buttons from vertical scrollbars
+    private void removeScrollArrows(JScrollPane scrollPane) {
+
+        JScrollBar verticalBar = scrollPane.getVerticalScrollBar();
+
+        verticalBar.setUI(new BasicScrollBarUI() {
+
+            @Override
+            protected JButton createDecreaseButton(int orientation) {
+                return createEmptyButton();
+            }
+
+            @Override
+            protected JButton createIncreaseButton(int orientation) {
+                return createEmptyButton();
+            }
+
+            private JButton createEmptyButton() {
+                JButton button = new JButton();
+                button.setPreferredSize(new Dimension(0, 0));
+                button.setMinimumSize(new Dimension(0, 0));
+                button.setMaximumSize(new Dimension(0, 0));
+                button.setBorder(null);
+                button.setVisible(false);
+                return button;
+            }
+        });
+
+        verticalBar.setPreferredSize(new Dimension(8, 0));
     }
 
     // Add a label and input field using GridBagLayout
@@ -247,20 +312,14 @@ public class AcademicPanel extends JPanel {
 
         JLabel heading = new JLabel(title, SwingConstants.CENTER);
 
-        heading.setFont(
-                new Font("SansSerif", Font.BOLD, 13)
-        );
+        heading.setFont(new Font("SansSerif", Font.BOLD, 13));
 
         value.setHorizontalAlignment(SwingConstants.CENTER);
-
-        value.setFont(
-                new Font("SansSerif", Font.BOLD, 20)
-        );
+        value.setFont(new Font("SansSerif", Font.BOLD, 20));
 
         card.add(heading, BorderLayout.NORTH);
         card.add(value, BorderLayout.CENTER);
 
         return card;
     }
-
 }

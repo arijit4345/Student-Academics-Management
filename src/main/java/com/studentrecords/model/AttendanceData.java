@@ -85,9 +85,5 @@ public class AttendanceData {
         public double percentage() {
             return totalClasses == 0 ? 0 : classesAttended * 100.0 / totalClasses;
         }
-
-        public boolean eligible() {
-            return totalClasses > 0 && percentage() >= 75;
-        }
     }
 }

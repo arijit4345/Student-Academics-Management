@@ -15,9 +15,6 @@ Run `database/student_academic_records.sql` in MySQL Workbench or from the MySQL
 
 Set your MySQL username and password in `src/main/resources/database.properties`. The application checks the connection when it starts.
 
-## Build and run on Windows
-
-Double-click `run.bat` or run it from a terminal in the project folder. It compiles the Java files and starts the application.
 
 ## Features
 
